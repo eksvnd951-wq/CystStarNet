@@ -1,0 +1,78 @@
+valid same as the final statistics for BR2, BR2c and the s models
+  BR2   mAP50 0.892 [0.865, 0.921]  cyst 0.869  female 0.916  mAP50-95 0.708  CCN MAE 1.29 CCC 0.889  FEMALE-CCN MAE 2.44 CCC 0.967
+  Y8    mAP50 0.852 [0.821, 0.886]  cyst 0.801  female 0.903  mAP50-95 0.634  CCN MAE 1.71 CCC 0.845  FEMALE-CCN MAE 2.44 CCC 0.974
+  Y11   mAP50 0.849 [0.814, 0.885]  cyst 0.799  female 0.899  mAP50-95 0.626  CCN MAE 1.50 CCC 0.832  FEMALE-CCN MAE 2.44 CCC 0.971
+  Y26   mAP50 0.849 [0.818, 0.877]  cyst 0.806  female 0.892  mAP50-95 0.615  CCN MAE 1.44 CCC 0.889  FEMALE-CCN MAE 2.62 CCC 0.966
+  BR2c  mAP50 0.892 [0.864, 0.921]  cyst 0.866  female 0.918  mAP50-95 0.602  CCN MAE 1.29 CCC 0.889  FEMALE-CCN MAE 2.44 CCC 0.967
+  Y8n   mAP50 0.834 [0.803, 0.865]  cyst 0.773  female 0.895  mAP50-95 0.604  CCN MAE 1.29 CCC 0.880  FEMALE-CCN MAE 2.41 CCC 0.973
+  Y11n  mAP50 0.850 [0.820, 0.884]  cyst 0.800  female 0.900  mAP50-95 0.620  CCN MAE 1.41 CCC 0.872  FEMALE-CCN MAE 2.44 CCC 0.968
+  Y26n  mAP50 0.850 [0.816, 0.883]  cyst 0.803  female 0.896  mAP50-95 0.616  CCN MAE 1.53 CCC 0.854  FEMALE-CCN MAE 2.44 CCC 0.973
+  CystStarNet − YOLOv8n-seg        mAP50     +0.058 [+0.037, +0.084]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        mAP50_95  +0.104 [+0.085, +0.127]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        agnostic_mAP50_95 +0.078 [+0.067, +0.091]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        abs_count_error_CCN +0.000 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLOv8n-seg        abs_count_error_FEMALE-CCN +0.029 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO11n-seg        mAP50     +0.042 [+0.028, +0.057]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        mAP50_95  +0.088 [+0.071, +0.106]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        agnostic_mAP50_95 +0.065 [+0.056, +0.076]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        abs_count_error_CCN -0.118 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO11n-seg        abs_count_error_FEMALE-CCN +0.000 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO26n-seg        mAP50     +0.043 [+0.026, +0.062]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        mAP50_95  +0.092 [+0.076, +0.111]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        agnostic_mAP50_95 +0.067 [+0.057, +0.079]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        abs_count_error_CCN -0.235 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO26n-seg        abs_count_error_FEMALE-CCN +0.000 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLOv8s-seg − YOLOv8n-seg        mAP50     +0.018 [+0.001, +0.040]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        mAP50_95  +0.030 [+0.016, +0.047]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        agnostic_mAP50_95 +0.025 [+0.017, +0.034]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        abs_count_error_CCN +0.412 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLOv8s-seg − YOLOv8n-seg        abs_count_error_FEMALE-CCN +0.029 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO11s-seg − YOLO11n-seg        mAP50     -0.001 [-0.017, +0.013]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        mAP50_95  +0.005 [-0.008, +0.017]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        agnostic_mAP50_95 +0.007 [-0.000, +0.015]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        abs_count_error_CCN +0.088 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO11s-seg − YOLO11n-seg        abs_count_error_FEMALE-CCN +0.000 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO26s-seg − YOLO26n-seg        mAP50     -0.001 [-0.017, +0.011]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        mAP50_95  -0.001 [-0.013, +0.008]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        agnostic_mAP50_95 -0.008 [-0.016, -0.001]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        abs_count_error_CCN -0.088 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO26s-seg − YOLO26n-seg        abs_count_error_FEMALE-CCN +0.176 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+test same as the final statistics for BR2, BR2c and the s models
+  BR2   mAP50 0.787 [0.747, 0.827]  cyst 0.664  female 0.910  mAP50-95 0.613  CCN MAE 2.34 CCC 0.698  FEMALE-CCN MAE 2.30 CCC 0.980
+  Y8    mAP50 0.769 [0.734, 0.804]  cyst 0.635  female 0.903  mAP50-95 0.571  CCN MAE 2.56 CCC 0.663  FEMALE-CCN MAE 2.26 CCC 0.983
+  Y11   mAP50 0.779 [0.741, 0.814]  cyst 0.666  female 0.891  mAP50-95 0.561  CCN MAE 1.72 CCC 0.792  FEMALE-CCN MAE 2.50 CCC 0.981
+  Y26   mAP50 0.781 [0.745, 0.820]  cyst 0.661  female 0.901  mAP50-95 0.562  CCN MAE 2.52 CCC 0.688  FEMALE-CCN MAE 2.22 CCC 0.981
+  BR2c  mAP50 0.784 [0.744, 0.825]  cyst 0.661  female 0.908  mAP50-95 0.528  CCN MAE 2.34 CCC 0.698  FEMALE-CCN MAE 2.30 CCC 0.980
+  Y8n   mAP50 0.753 [0.708, 0.791]  cyst 0.617  female 0.889  mAP50-95 0.537  CCN MAE 1.44 CCC 0.820  FEMALE-CCN MAE 2.52 CCC 0.979
+  Y11n  mAP50 0.772 [0.734, 0.809]  cyst 0.641  female 0.903  mAP50-95 0.552  CCN MAE 1.86 CCC 0.783  FEMALE-CCN MAE 2.08 CCC 0.986
+  Y26n  mAP50 0.784 [0.749, 0.818]  cyst 0.658  female 0.909  mAP50-95 0.567  CCN MAE 2.00 CCC 0.756  FEMALE-CCN MAE 1.92 CCC 0.987
+  CystStarNet − YOLOv8n-seg        mAP50     +0.034 [+0.014, +0.060]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        mAP50_95  +0.076 [+0.058, +0.097]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        agnostic_mAP50_95 +0.058 [+0.045, +0.070]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLOv8n-seg        abs_count_error_CCN +0.900 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLOv8n-seg        abs_count_error_FEMALE-CCN -0.220 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO11n-seg        mAP50     +0.015 [-0.005, +0.038]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        mAP50_95  +0.060 [+0.044, +0.078]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        agnostic_mAP50_95 +0.046 [+0.036, +0.057]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO11n-seg        abs_count_error_CCN +0.480 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO11n-seg        abs_count_error_FEMALE-CCN +0.220 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO26n-seg        mAP50     +0.003 [-0.017, +0.023]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        mAP50_95  +0.046 [+0.027, +0.065]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        agnostic_mAP50_95 +0.042 [+0.030, +0.053]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  CystStarNet − YOLO26n-seg        abs_count_error_CCN +0.340 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  CystStarNet − YOLO26n-seg        abs_count_error_FEMALE-CCN +0.380 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLOv8s-seg − YOLOv8n-seg        mAP50     +0.016 [-0.006, +0.041]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        mAP50_95  +0.035 [+0.017, +0.053]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        agnostic_mAP50_95 +0.027 [+0.017, +0.037]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLOv8s-seg − YOLOv8n-seg        abs_count_error_CCN +1.120 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLOv8s-seg − YOLOv8n-seg        abs_count_error_FEMALE-CCN -0.260 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO11s-seg − YOLO11n-seg        mAP50     +0.007 [-0.013, +0.027]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        mAP50_95  +0.009 [-0.007, +0.023]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        agnostic_mAP50_95 -0.000 [-0.007, +0.009]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO11s-seg − YOLO11n-seg        abs_count_error_CCN -0.140 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO11s-seg − YOLO11n-seg        abs_count_error_FEMALE-CCN +0.420 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO26s-seg − YOLO26n-seg        mAP50     -0.002 [-0.023, +0.016]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        mAP50_95  -0.005 [-0.021, +0.011]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        agnostic_mAP50_95 -0.012 [-0.023, -0.001]  ['a', 'b', 'ci95', 'comparison', 'difference', 'metric', 'share_not_above_zero']
+  YOLO26s-seg − YOLO26n-seg        abs_count_error_CCN +0.520 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']
+  YOLO26s-seg − YOLO26n-seg        abs_count_error_FEMALE-CCN +0.300 [+nan, +nan]  ['a', 'b', 'comparison', 'difference', 'metric', 'n_nonzero', 'p_holm', 'p_value', 'statistic']

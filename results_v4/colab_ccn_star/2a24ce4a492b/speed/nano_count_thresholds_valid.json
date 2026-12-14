@@ -1,0 +1,14 @@
+{
+ "yolov8n": {
+  "CCN": 0.41,
+  "FEMALE-CCN": 0.43
+ },
+ "yolo11n": {
+  "CCN": 0.37,
+  "FEMALE-CCN": 0.49
+ },
+ "yolo26n": {
+  "CCN": 0.31,
+  "FEMALE-CCN": 0.35
+ }
+}

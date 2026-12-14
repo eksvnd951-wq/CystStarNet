@@ -1,0 +1,213 @@
+{
+ "protocol": "Inference time, parameters and FLOPs of CystStarNet (coarse, selective and full refinement) and YOLO-seg models.\n\nProtocol (2026-11-20)\n- Same photos, same device, batch 1. Photos are decoded into memory first, so disk reads and JPEG decoding are left\n  out for every model. No labels are read: timing makes no accuracy claim, and only valid photos are used.\n- Each configuration first runs ``--warmup`` photos untimed, then every photo ``--repeats`` times. CUDA work is\n  synchronised before each clock read. Reported: mean, median and interquartile range of seconds per photo.\n- Two output settings:\n  * evaluation: the setting of the accuracy tables (score floor 0.001, at most 300 candidates per photo);\n  * counting: only detections at or above the per-class count thresholds chosen on valid (``final_valid.json``).\n- CystStarNet boundary refinement (prior refiner of run A, as in the paper) on three candidate sets of the\n  evaluation setting: all candidates, candidates with score >= 0.10, and the counted detections.\n- ``model only``: one forward pass of the network (CystStarNet: the full photo; YOLO: Ultralytics' own inference\n  time at imgsz 1280), without decoding or masks.\nFLOPs come from ``torch.utils.flop_counter`` (2 FLOPs per multiply-add) on the input size each model sees.",
+ "device": "cpu",
+ "device_name": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "torch": "2.14.1+cpu",
+ "ultralytics": "8.4.208",
+ "threads": 16,
+ "cpu_count": 32,
+ "split": "valid",
+ "photos": 34,
+ "repeats": 3,
+ "warmup": 3,
+ "selective_score": 0.1,
+ "count_thresholds": {
+  "yolov8s": {
+   "CCN": 0.4,
+   "FEMALE-CCN": 0.55
+  },
+  "yolo11s": {
+   "CCN": 0.59,
+   "FEMALE-CCN": 0.4
+  },
+  "yolo26s": {
+   "CCN": 0.29,
+   "FEMALE-CCN": 0.32
+  },
+  "BR2": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  }
+ },
+ "time": "2026-12-14 14:47:33",
+ "models": {
+  "yolov8sd": {
+   "weights": "yolov8s/weights/best.pt",
+   "params": 11790870,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 29.94,
+   "candidates_per_photo": {
+    "counting": 28.6
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0593,
+     "median_s": 0.0577,
+     "q25_s": 0.0528,
+     "q75_s": 0.0645,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.0781,
+     "median_s": 0.0764,
+     "q25_s": 0.0652,
+     "q75_s": 0.0885,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  },
+  "yolo11sd": {
+   "weights": "yolo11s/weights/best.pt",
+   "params": 10083062,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 24.66,
+   "candidates_per_photo": {
+    "counting": 28.8
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0804,
+     "median_s": 0.0747,
+     "q25_s": 0.0636,
+     "q75_s": 0.0902,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1071,
+     "median_s": 0.1037,
+     "q25_s": 0.0825,
+     "q75_s": 0.1294,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  },
+  "yolo26sd": {
+   "weights": "yolo26s/weights/best.pt",
+   "params": 11435366,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 27.68,
+   "candidates_per_photo": {
+    "counting": 30.1
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0722,
+     "median_s": 0.072,
+     "q25_s": 0.0653,
+     "q75_s": 0.0805,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.0951,
+     "median_s": 0.0932,
+     "q25_s": 0.0785,
+     "q75_s": 0.111,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  },
+  "yolov8nd": {
+   "weights": "yolov8n/weights/best.pt",
+   "params": 3391014,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 8.92,
+   "candidates_per_photo": {
+    "counting": 27.9
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.034,
+     "median_s": 0.035,
+     "q25_s": 0.0291,
+     "q75_s": 0.038,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.0579,
+     "median_s": 0.0565,
+     "q25_s": 0.0422,
+     "q75_s": 0.0752,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  },
+  "yolo11nd": {
+   "weights": "yolo11n/weights/best.pt",
+   "params": 2857894,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 7.26,
+   "candidates_per_photo": {
+    "counting": 28.5
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0283,
+     "median_s": 0.0274,
+     "q25_s": 0.0248,
+     "q75_s": 0.0307,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.0523,
+     "median_s": 0.0536,
+     "q25_s": 0.0372,
+     "q75_s": 0.0628,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  },
+  "yolo26nd": {
+   "weights": "yolo26n/weights/best.pt",
+   "params": 3083302,
+   "input_hw": [
+    480,
+    640
+   ],
+   "gflops": 7.65,
+   "candidates_per_photo": {
+    "counting": 29.8
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0394,
+     "median_s": 0.0388,
+     "q25_s": 0.0371,
+     "q75_s": 0.0406,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.0674,
+     "median_s": 0.0662,
+     "q25_s": 0.0495,
+     "q75_s": 0.0814,
+     "n": 102
+    }
+   },
+   "threads_after": 8
+  }
+ }
+}

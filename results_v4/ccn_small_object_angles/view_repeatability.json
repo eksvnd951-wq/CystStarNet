@@ -1,0 +1,153 @@
+{
+ "schema": "ccn.view_repeatability.v1",
+ "split": "valid",
+ "pairs_tried": 294,
+ "pairs_accepted": 14,
+ "note": "Exploratory; valid only; nothing selected. Object views of one object are not independent, so the intervals (Wilson) are too narrow.",
+ "who": {
+  "labels": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 80,
+    "same_class_there": 59,
+    "other_class_there": 7,
+    "nothing_there": 14,
+    "share_same_class": 0.7375,
+    "wilson95": [
+     0.6318083375343555,
+     0.8214272877399715
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 244,
+    "same_class_there": 193,
+    "other_class_there": 8,
+    "nothing_there": 43,
+    "share_same_class": 0.7909836065573771,
+    "wilson95": [
+     0.7356503472289412,
+     0.8372962444651088
+    ]
+   }
+  },
+  "BR2_full_refined": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 85,
+    "same_class_there": 61,
+    "other_class_there": 2,
+    "nothing_there": 22,
+    "share_same_class": 0.7176470588235294,
+    "wilson95": [
+     0.6141587579262482,
+     0.8023128049451995
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 248,
+    "same_class_there": 218,
+    "other_class_there": 3,
+    "nothing_there": 27,
+    "share_same_class": 0.8790322580645161,
+    "wilson95": [
+     0.8325631488982327,
+     0.9139378263179351
+    ]
+   }
+  },
+  "BR3_full_refined": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 83,
+    "same_class_there": 62,
+    "other_class_there": 2,
+    "nothing_there": 19,
+    "share_same_class": 0.7469879518072289,
+    "wilson95": [
+     0.6439750140305585,
+     0.8281489449936879
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 255,
+    "same_class_there": 230,
+    "other_class_there": 1,
+    "nothing_there": 24,
+    "share_same_class": 0.9019607843137255,
+    "wilson95": [
+     0.8592801289122416,
+     0.9327100303202773
+    ]
+   }
+  },
+  "yolov8s_full1280": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 97,
+    "same_class_there": 72,
+    "other_class_there": 2,
+    "nothing_there": 23,
+    "share_same_class": 0.7422680412371134,
+    "wilson95": [
+     0.6471721989159662,
+     0.8189052929128029
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 264,
+    "same_class_there": 230,
+    "other_class_there": 2,
+    "nothing_there": 32,
+    "share_same_class": 0.8712121212121212,
+    "wilson95": [
+     0.8254202252452152,
+     0.9063555705982982
+    ]
+   }
+  },
+  "yolo11s_full1280": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 79,
+    "same_class_there": 60,
+    "other_class_there": 1,
+    "nothing_there": 18,
+    "share_same_class": 0.759493670886076,
+    "wilson95": [
+     0.6546409953317426,
+     0.8402794311206679
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 267,
+    "same_class_there": 226,
+    "other_class_there": 2,
+    "nothing_there": 39,
+    "share_same_class": 0.846441947565543,
+    "wilson95": [
+     0.7983106116151821,
+     0.8847454624886482
+    ]
+   }
+  },
+  "yolo26s_full1280": {
+   "CCN": {
+    "object_views_inside_the_other_photo": 91,
+    "same_class_there": 56,
+    "other_class_there": 1,
+    "nothing_there": 34,
+    "share_same_class": 0.6153846153846154,
+    "wilson95": [
+     0.5126857717570245,
+     0.7087360515778834
+    ]
+   },
+   "FEMALE-CCN": {
+    "object_views_inside_the_other_photo": 257,
+    "same_class_there": 214,
+    "other_class_there": 2,
+    "nothing_there": 41,
+    "share_same_class": 0.8326848249027238,
+    "wilson95": [
+     0.7822232721489636,
+     0.8733470049847453
+    ]
+   }
+  }
+ }
+}

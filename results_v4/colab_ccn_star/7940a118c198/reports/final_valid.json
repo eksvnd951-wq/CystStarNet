@@ -1,0 +1,1259 @@
+{
+ "split": "valid",
+ "n_photos": 34,
+ "rows": [
+  {
+   "config": "BR2_full_refined",
+   "mask_mAP50": 0.8922819551228742,
+   "mask_mAP75": 0.813439317838782,
+   "mask_mAP50_95": 0.7078433287213299,
+   "box_mAP50": 0.8870435712342452,
+   "box_mAP50_95": 0.6988831074308723,
+   "CCN_mask_AP50": 0.86896055858032,
+   "FEMALE_mask_AP50": 0.9156033516654286,
+   "agnostic_mask_mAP50": 0.9198682302521628,
+   "agnostic_mask_mAP50_95": 0.7363096625578365,
+   "CCN_count_MAE": 1.2941176470588236,
+   "FEMALE_count_MAE": 2.4411764705882355,
+   "seconds_per_photo": 8.349
+  },
+  {
+   "config": "BR3_full_refined",
+   "mask_mAP50": 0.8942550451996503,
+   "mask_mAP75": 0.8040574914162971,
+   "mask_mAP50_95": 0.7048833564437884,
+   "box_mAP50": 0.8878989303545606,
+   "box_mAP50_95": 0.6967462444624558,
+   "CCN_mask_AP50": 0.87102203534172,
+   "FEMALE_mask_AP50": 0.9174880550575808,
+   "agnostic_mask_mAP50": 0.9214816337634997,
+   "agnostic_mask_mAP50_95": 0.736468185311699,
+   "CCN_count_MAE": 1.3529411764705883,
+   "FEMALE_count_MAE": 2.5294117647058822,
+   "seconds_per_photo": 8.221
+  },
+  {
+   "config": "yolov8s_full1280",
+   "mask_mAP50": 0.8503893457836077,
+   "mask_mAP75": 0.7911305898958254,
+   "mask_mAP50_95": 0.6591669947014458,
+   "box_mAP50": 0.8471215070718798,
+   "box_mAP50_95": 0.6516043298821766,
+   "CCN_mask_AP50": 0.7976279883884634,
+   "FEMALE_mask_AP50": 0.9031507031787518,
+   "agnostic_mask_mAP50": 0.9019348659594798,
+   "agnostic_mask_mAP50_95": 0.7091989975012072,
+   "CCN_count_MAE": 1.7058823529411764,
+   "FEMALE_count_MAE": 2.4411764705882355,
+   "seconds_per_photo": 0.777
+  },
+  {
+   "config": "yolo11s_full1280",
+   "mask_mAP50": 0.8484606608490559,
+   "mask_mAP75": 0.7799617564764769,
+   "mask_mAP50_95": 0.6494454864106202,
+   "box_mAP50": 0.8417878879532672,
+   "box_mAP50_95": 0.6525849857502847,
+   "CCN_mask_AP50": 0.7984235065186971,
+   "FEMALE_mask_AP50": 0.8984978151794146,
+   "agnostic_mask_mAP50": 0.9047921733924574,
+   "agnostic_mask_mAP50_95": 0.7015676235400534,
+   "CCN_count_MAE": 1.5,
+   "FEMALE_count_MAE": 2.4411764705882355,
+   "seconds_per_photo": 0.826
+  },
+  {
+   "config": "yolo26s_full1280",
+   "mask_mAP50": 0.8490018641285679,
+   "mask_mAP75": 0.77724404554672,
+   "mask_mAP50_95": 0.6440540520768608,
+   "box_mAP50": 0.842648202286219,
+   "box_mAP50_95": 0.6616230945476201,
+   "CCN_mask_AP50": 0.8058777552020784,
+   "FEMALE_mask_AP50": 0.8921259730550574,
+   "agnostic_mask_mAP50": 0.9007890819963152,
+   "agnostic_mask_mAP50_95": 0.6905313572170976,
+   "CCN_count_MAE": 1.4411764705882353,
+   "FEMALE_count_MAE": 2.6176470588235294,
+   "seconds_per_photo": 0.76
+  },
+  {
+   "config": "BR2_full_coarse",
+   "mask_mAP50": 0.8917946291883571,
+   "mask_mAP75": 0.732980329270237,
+   "mask_mAP50_95": 0.6016850456262721,
+   "box_mAP50": 0.8815064057329955,
+   "box_mAP50_95": 0.5608160236082006,
+   "CCN_mask_AP50": 0.8657651251770055,
+   "FEMALE_mask_AP50": 0.9178241331997088,
+   "agnostic_mask_mAP50": 0.9209057104562602,
+   "agnostic_mask_mAP50_95": 0.6318984844418992,
+   "CCN_count_MAE": 1.2941176470588236,
+   "FEMALE_count_MAE": 2.4411764705882355,
+   "seconds_per_photo": 0.549
+  },
+  {
+   "config": "BR3_full_coarse",
+   "mask_mAP50": 0.894401678032174,
+   "mask_mAP75": 0.7301313844922973,
+   "mask_mAP50_95": 0.6005201118801403,
+   "box_mAP50": 0.8807431811061367,
+   "box_mAP50_95": 0.5602721616281411,
+   "CCN_mask_AP50": 0.8640301826880024,
+   "FEMALE_mask_AP50": 0.9247731733763458,
+   "agnostic_mask_mAP50": 0.9223924855425405,
+   "agnostic_mask_mAP50_95": 0.6321120422427448,
+   "CCN_count_MAE": 1.3529411764705883,
+   "FEMALE_count_MAE": 2.5294117647058822,
+   "seconds_per_photo": 0.444
+  }
+ ],
+ "reports": {
+  "BR2_full_refined": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 10200,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8922819551228742,
+    "mAP75": 0.813439317838782,
+    "mAP50_95": 0.7078433287213299,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.86896055858032,
+      "AP75": 0.7540197403935257,
+      "AP50_95": 0.6712672175448232
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9156033516654286,
+      "AP75": 0.872858895284038,
+      "AP50_95": 0.7444194398978369
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8870435712342452,
+    "mAP75": 0.8015838058274972,
+    "mAP50_95": 0.6988831074308723,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8579461093331202,
+      "AP75": 0.7481390924814567,
+      "AP50_95": 0.6619867949040621
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9161410331353701,
+      "AP75": 0.8550285191735378,
+      "AP50_95": 0.7357794199576826
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 7464,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9198682302521628,
+     "mAP75": 0.8553931004272483,
+     "mAP50_95": 0.7363096625578365,
+     "per_class": {
+      "object": {
+       "AP50": 0.9198682302521628,
+       "AP75": 0.8553931004272483,
+       "AP50_95": 0.7363096625578365
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.9137587747027209,
+     "mAP75": 0.840301886665715,
+     "mAP50_95": 0.726949300287314,
+     "per_class": {
+      "object": {
+       "AP50": 0.9137587747027209,
+       "AP75": 0.840301886665715,
+       "AP50_95": 0.726949300287314
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.35,
+     "MAE": 1.2941176470588236,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.39,
+     "MAE": 2.4411764705882355,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "BR2_full_refined",
+   "n_photos": 34,
+   "seconds_per_photo": 8.349
+  },
+  "BR3_full_refined": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 10200,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8942550451996503,
+    "mAP75": 0.8040574914162971,
+    "mAP50_95": 0.7048833564437884,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.87102203534172,
+      "AP75": 0.7408821354470222,
+      "AP50_95": 0.6630303239834192
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9174880550575808,
+      "AP75": 0.8672328473855722,
+      "AP50_95": 0.7467363889041575
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8878989303545606,
+    "mAP75": 0.8076610684462315,
+    "mAP50_95": 0.6967462444624558,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8577340884379394,
+      "AP75": 0.757176518745489,
+      "AP50_95": 0.6544810797801697
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9180637722711815,
+      "AP75": 0.8581456181469739,
+      "AP50_95": 0.7390114091447417
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 7787,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9214816337634997,
+     "mAP75": 0.8521299665627577,
+     "mAP50_95": 0.736468185311699,
+     "per_class": {
+      "object": {
+       "AP50": 0.9214816337634997,
+       "AP75": 0.8521299665627577,
+       "AP50_95": 0.736468185311699
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.9199419241412492,
+     "mAP75": 0.8471815257204223,
+     "mAP50_95": 0.7286566282383501,
+     "per_class": {
+      "object": {
+       "AP50": 0.9199419241412492,
+       "AP75": 0.8471815257204223,
+       "AP50_95": 0.7286566282383501
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.35,
+     "MAE": 1.3529411764705883,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.39,
+     "MAE": 2.5294117647058822,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "BR3_full_refined",
+   "n_photos": 34,
+   "seconds_per_photo": 8.221
+  },
+  "yolov8s_full1280": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 6941,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8503893457836077,
+    "mAP75": 0.7911305898958254,
+    "mAP50_95": 0.6591669947014458,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.7976279883884634,
+      "AP75": 0.7215032054957202,
+      "AP50_95": 0.597363485683299
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9031507031787518,
+      "AP75": 0.8607579742959307,
+      "AP50_95": 0.7209705037195926
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8471215070718798,
+    "mAP75": 0.7601248360277905,
+    "mAP50_95": 0.6516043298821766,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.7923429449703134,
+      "AP75": 0.6796154552346432,
+      "AP50_95": 0.5753244266554995
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9019000691734466,
+      "AP75": 0.8406342168209379,
+      "AP50_95": 0.727884233108854
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 5572,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9019348659594798,
+     "mAP75": 0.849327954476687,
+     "mAP50_95": 0.7091989975012072,
+     "per_class": {
+      "object": {
+       "AP50": 0.9019348659594798,
+       "AP75": 0.849327954476687,
+       "AP50_95": 0.7091989975012072
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.9004244696967701,
+     "mAP75": 0.8249972618130387,
+     "mAP50_95": 0.71141601472193,
+     "per_class": {
+      "object": {
+       "AP50": 0.9004244696967701,
+       "AP75": 0.8249972618130387,
+       "AP50_95": 0.71141601472193
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.4,
+     "MAE": 1.7058823529411764,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.55,
+     "MAE": 2.4411764705882355,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "yolov8s_full1280",
+   "n_photos": 34,
+   "seconds_per_photo": 0.777
+  },
+  "yolo11s_full1280": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 7399,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8484606608490559,
+    "mAP75": 0.7799617564764769,
+    "mAP50_95": 0.6494454864106202,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.7984235065186971,
+      "AP75": 0.7083009824870895,
+      "AP50_95": 0.5929980820088265
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.8984978151794146,
+      "AP75": 0.8516225304658642,
+      "AP50_95": 0.7058928908124138
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8417878879532672,
+    "mAP75": 0.7704806893835213,
+    "mAP50_95": 0.6525849857502847,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.7865595432342442,
+      "AP75": 0.6948257596987061,
+      "AP50_95": 0.5764789704083089
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.8970162326722902,
+      "AP75": 0.8461356190683365,
+      "AP50_95": 0.7286910010922604
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 6195,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9047921733924574,
+     "mAP75": 0.8473624701886194,
+     "mAP50_95": 0.7015676235400534,
+     "per_class": {
+      "object": {
+       "AP50": 0.9047921733924574,
+       "AP75": 0.8473624701886194,
+       "AP50_95": 0.7015676235400534
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.8961162418443692,
+     "mAP75": 0.837428890549605,
+     "mAP50_95": 0.7147433071441566,
+     "per_class": {
+      "object": {
+       "AP50": 0.8961162418443692,
+       "AP75": 0.837428890549605,
+       "AP50_95": 0.7147433071441566
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.59,
+     "MAE": 1.5,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.4,
+     "MAE": 2.4411764705882355,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "yolo11s_full1280",
+   "n_photos": 34,
+   "seconds_per_photo": 0.826
+  },
+  "yolo26s_full1280": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 6764,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8490018641285679,
+    "mAP75": 0.77724404554672,
+    "mAP50_95": 0.6440540520768608,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8058777552020784,
+      "AP75": 0.7107063361277133,
+      "AP50_95": 0.5930808454294687
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.8921259730550574,
+      "AP75": 0.8437817549657267,
+      "AP50_95": 0.6950272587242529
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.842648202286219,
+    "mAP75": 0.767922949329335,
+    "mAP50_95": 0.6616230945476201,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.7945718424295729,
+      "AP75": 0.6933825289675408,
+      "AP50_95": 0.5965138581587429
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.890724562142865,
+      "AP75": 0.8424633696911292,
+      "AP50_95": 0.7267323309364976
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 5814,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9007890819963152,
+     "mAP75": 0.8360732653261679,
+     "mAP50_95": 0.6905313572170976,
+     "per_class": {
+      "object": {
+       "AP50": 0.9007890819963152,
+       "AP75": 0.8360732653261679,
+       "AP50_95": 0.6905313572170976
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.8933317677392653,
+     "mAP75": 0.8280227243997372,
+     "mAP50_95": 0.7145500309306548,
+     "per_class": {
+      "object": {
+       "AP50": 0.8933317677392653,
+       "AP75": 0.8280227243997372,
+       "AP50_95": 0.7145500309306548
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.29,
+     "MAE": 1.4411764705882353,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.32,
+     "MAE": 2.6176470588235294,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "yolo26s_full1280",
+   "n_photos": 34,
+   "seconds_per_photo": 0.76
+  },
+  "BR2_full_coarse": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 10200,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.8917946291883571,
+    "mAP75": 0.732980329270237,
+    "mAP50_95": 0.6016850456262721,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8657651251770055,
+      "AP75": 0.6686200871688653,
+      "AP50_95": 0.5576768333713411
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9178241331997088,
+      "AP75": 0.7973405713716092,
+      "AP50_95": 0.6456932578812032
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8815064057329955,
+    "mAP75": 0.6524894234249455,
+    "mAP50_95": 0.5608160236082006,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8537659257754333,
+      "AP75": 0.5749136509296935,
+      "AP50_95": 0.5122587241173784
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9092468856905576,
+      "AP75": 0.7300651959201974,
+      "AP50_95": 0.609373323099023
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 7602,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9209057104562602,
+     "mAP75": 0.7757739562007693,
+     "mAP50_95": 0.6318984844418992,
+     "per_class": {
+      "object": {
+       "AP50": 0.9209057104562602,
+       "AP75": 0.7757739562007693,
+       "AP50_95": 0.6318984844418992
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.9092605392273974,
+     "mAP75": 0.699126956332485,
+     "mAP50_95": 0.5930161669418784,
+     "per_class": {
+      "object": {
+       "AP50": 0.9092605392273974,
+       "AP75": 0.699126956332485,
+       "AP50_95": 0.5930161669418784
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.35,
+     "MAE": 1.2941176470588236,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.39,
+     "MAE": 2.4411764705882355,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "BR2_full_coarse",
+   "n_photos": 34,
+   "seconds_per_photo": 0.549
+  },
+  "BR3_full_coarse": {
+   "n_images": 34,
+   "n_gt": 990,
+   "n_dets": 10200,
+   "max_dets": 100,
+   "segm": {
+    "mAP50": 0.894401678032174,
+    "mAP75": 0.7301313844922973,
+    "mAP50_95": 0.6005201118801403,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8640301826880024,
+      "AP75": 0.6629497990188072,
+      "AP50_95": 0.5520800867249187
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9247731733763458,
+      "AP75": 0.7973129699657874,
+      "AP50_95": 0.648960137035362
+     }
+    }
+   },
+   "bbox": {
+    "mAP50": 0.8807431811061367,
+    "mAP75": 0.6536325252720188,
+    "mAP50_95": 0.5602721616281411,
+    "per_class": {
+     "CCN": {
+      "AP50": 0.8457165245148184,
+      "AP75": 0.5787409290157375,
+      "AP50_95": 0.5062857919166173
+     },
+     "FEMALE-CCN": {
+      "AP50": 0.9157698376974548,
+      "AP75": 0.7285241215283003,
+      "AP50_95": 0.6142585313396648
+     }
+    }
+   },
+   "agnostic": {
+    "n_images": 34,
+    "n_gt": 990,
+    "n_dets": 7938,
+    "max_dets": 100,
+    "segm": {
+     "mAP50": 0.9223924855425405,
+     "mAP75": 0.7755909002331312,
+     "mAP50_95": 0.6321120422427448,
+     "per_class": {
+      "object": {
+       "AP50": 0.9223924855425405,
+       "AP75": 0.7755909002331312,
+       "AP50_95": 0.6321120422427448
+      }
+     }
+    },
+    "bbox": {
+     "mAP50": 0.9121600286518619,
+     "mAP75": 0.7007058963559102,
+     "mAP50_95": 0.5952871916416511,
+     "per_class": {
+      "object": {
+       "AP50": 0.9121600286518619,
+       "AP75": 0.7007058963559102,
+       "AP50_95": 0.5952871916416511
+      }
+     }
+    }
+   },
+   "counts": {
+    "CCN": {
+     "threshold": 0.35,
+     "MAE": 1.3529411764705883,
+     "mean_gt_per_image": 6.705882352941177
+    },
+    "FEMALE-CCN": {
+     "threshold": 0.39,
+     "MAE": 2.5294117647058822,
+     "mean_gt_per_image": 22.41176470588235
+    }
+   },
+   "count_thresholds_chosen_on_this_split": true,
+   "split": "valid",
+   "config": "BR3_full_coarse",
+   "n_photos": 34,
+   "seconds_per_photo": 0.444
+  }
+ },
+ "count_thresholds": {
+  "BR2_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "yolov8s_full1280": {
+   "CCN": 0.4,
+   "FEMALE-CCN": 0.55
+  },
+  "yolo11s_full1280": {
+   "CCN": 0.59,
+   "FEMALE-CCN": 0.4
+  },
+  "yolo26s_full1280": {
+   "CCN": 0.29,
+   "FEMALE-CCN": 0.32
+  },
+  "BR2_full_coarse": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3_full_coarse": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  }
+ },
+ "counted_cyst_detections": {
+  "BR2_full_refined": {
+   "found": 186,
+   "on a female label": 18,
+   "on no label": 32
+  },
+  "BR3_full_refined": {
+   "found": 179,
+   "on a female label": 14,
+   "on no label": 27
+  },
+  "yolov8s_full1280": {
+   "found": 180,
+   "on a female label": 17,
+   "on no label": 51
+  },
+  "yolo11s_full1280": {
+   "found": 163,
+   "on a female label": 17,
+   "on no label": 21
+  },
+  "yolo26s_full1280": {
+   "found": 171,
+   "on a female label": 13,
+   "on no label": 49
+  },
+  "BR2_full_coarse": {
+   "found": 186,
+   "on a female label": 18,
+   "on no label": 32
+  },
+  "BR3_full_coarse": {
+   "found": 178,
+   "on a female label": 14,
+   "on no label": 28
+  }
+ },
+ "photo_bootstrap": {
+  "BR2_full_refined": {
+   "mAP50_95": {
+    "value": 0.7078433287213299,
+    "ci95": [
+     0.6815783089839327,
+     0.7365993274990312
+    ]
+   },
+   "mAP50": {
+    "value": 0.8922819551228742,
+    "ci95": [
+     0.8652829520643579,
+     0.9212083607992649
+    ]
+   },
+   "CCN_AP50": {
+    "value": 0.86896055858032,
+    "ci95": [
+     0.8225171829825746,
+     0.9135705684652954
+    ]
+   },
+   "FEMALE-CCN_AP50": {
+    "value": 0.9156033516654286,
+    "ci95": [
+     0.8908146582030937,
+     0.9418692650852063
+    ]
+   }
+  },
+  "BR3_full_refined": {
+   "mAP50_95": {
+    "value": 0.7048833564437884,
+    "ci95": [
+     0.677717378507401,
+     0.7335826749504235
+    ]
+   },
+   "mAP50": {
+    "value": 0.8942550451996504,
+    "ci95": [
+     0.8668006118958617,
+     0.9209936474838597
+    ]
+   },
+   "CCN_AP50": {
+    "value": 0.87102203534172,
+    "ci95": [
+     0.8238393380631164,
+     0.9142156310393956
+    ]
+   },
+   "FEMALE-CCN_AP50": {
+    "value": 0.9174880550575808,
+    "ci95": [
+     0.8915498818214841,
+     0.940439205405659
+    ]
+   }
+  },
+  "yolov8s_full1280": {
+   "mAP50_95": {
+    "value": 0.6591669947014458,
+    "ci95": [
+     0.6307974133236168,
+     0.6901335912426458
+    ]
+   },
+   "mAP50": {
+    "value": 0.8503893457836077,
+    "ci95": [
+     0.8183862493640998,
+     0.8840509726917919
+    ]
+   },
+   "CCN_AP50": {
+    "value": 0.7976279883884634,
+    "ci95": [
+     0.7455192898966243,
+     0.8524447198186218
+    ]
+   },
+   "FEMALE-CCN_AP50": {
+    "value": 0.9031507031787518,
+    "ci95": [
+     0.8692676084114909,
+     0.932461648258374
+    ]
+   }
+  },
+  "yolo11s_full1280": {
+   "mAP50_95": {
+    "value": 0.6494454864106202,
+    "ci95": [
+     0.6170393288478402,
+     0.6842240559562432
+    ]
+   },
+   "mAP50": {
+    "value": 0.8484606608490559,
+    "ci95": [
+     0.8135855833347488,
+     0.8847190146448712
+    ]
+   },
+   "CCN_AP50": {
+    "value": 0.7984235065186971,
+    "ci95": [
+     0.7456170097608049,
+     0.8553652205560601
+    ]
+   },
+   "FEMALE-CCN_AP50": {
+    "value": 0.8984978151794146,
+    "ci95": [
+     0.8660899161432553,
+     0.925443296065389
+    ]
+   }
+  },
+  "yolo26s_full1280": {
+   "mAP50_95": {
+    "value": 0.6440540520768608,
+    "ci95": [
+     0.6172709046703767,
+     0.6698553291874788
+    ]
+   },
+   "mAP50": {
+    "value": 0.8490018641285679,
+    "ci95": [
+     0.8178157778139118,
+     0.8777592883187598
+    ]
+   },
+   "CCN_AP50": {
+    "value": 0.8058777552020784,
+    "ci95": [
+     0.75790635386109,
+     0.8531518122949667
+    ]
+   },
+   "FEMALE-CCN_AP50": {
+    "value": 0.8921259730550574,
+    "ci95": [
+     0.8633841478914832,
+     0.9152779225603859
+    ]
+   }
+  }
+ },
+ "paired_photo_bootstrap": {
+  "BR2_full_refined - BR3_full_refined": {
+   "mAP50_95": {
+    "difference": 0.0029599722775415227,
+    "ci95": [
+     -0.0015616707494445878,
+     0.008877334119278804
+    ],
+    "share_not_above_zero": 0.1255
+   },
+   "mAP50": {
+    "difference": -0.0019730900767761517,
+    "ci95": [
+     -0.0050197124633485106,
+     0.0038262813600942317
+    ],
+    "share_not_above_zero": 0.6545
+   },
+   "CCN_AP50": {
+    "difference": -0.002061476761400005,
+    "ci95": [
+     -0.008615521604027256,
+     0.006308926522025557
+    ],
+    "share_not_above_zero": 0.6345
+   },
+   "FEMALE-CCN_AP50": {
+    "difference": -0.0018847033921521872,
+    "ci95": [
+     -0.0068922485436949685,
+     0.006450092133148849
+    ],
+    "share_not_above_zero": 0.6165
+   }
+  },
+  "BR2_full_refined - yolov8s_full1280": {
+   "mAP50_95": {
+    "difference": 0.04867633401988414,
+    "ci95": [
+     0.03377783318779295,
+     0.06453106015016703
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "mAP50": {
+    "difference": 0.04189260933926653,
+    "ci95": [
+     0.024056761877509682,
+     0.06340711871313266
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "CCN_AP50": {
+    "difference": 0.07133257019185657,
+    "ci95": [
+     0.03833747012273257,
+     0.10818533465362001
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "FEMALE-CCN_AP50": {
+    "difference": 0.01245264848667682,
+    "ci95": [
+     0.0003310229824416551,
+     0.03069841748437724
+    ],
+    "share_not_above_zero": 0.0235
+   }
+  },
+  "BR2_full_refined - yolo11s_full1280": {
+   "mAP50_95": {
+    "difference": 0.05839784231070977,
+    "ci95": [
+     0.04365188038873611,
+     0.07586350588041182
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "mAP50": {
+    "difference": 0.04382129427381831,
+    "ci95": [
+     0.02738683103783393,
+     0.06387178978996796
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "CCN_AP50": {
+    "difference": 0.07053705206162286,
+    "ci95": [
+     0.041264278149712674,
+     0.10187316111008517
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "FEMALE-CCN_AP50": {
+    "difference": 0.017105536486013984,
+    "ci95": [
+     0.008137310733256244,
+     0.03227242096212783
+    ],
+    "share_not_above_zero": 0.001
+   }
+  },
+  "BR2_full_refined - yolo26s_full1280": {
+   "mAP50_95": {
+    "difference": 0.0637892766444691,
+    "ci95": [
+     0.05072910825512294,
+     0.08114554746652045
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "mAP50": {
+    "difference": 0.0432800909943063,
+    "ci95": [
+     0.02929771750421919,
+     0.06477731850630981
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "CCN_AP50": {
+    "difference": 0.06308280337824157,
+    "ci95": [
+     0.035481274191255636,
+     0.09681819702896734
+    ],
+    "share_not_above_zero": 0.0
+   },
+   "FEMALE-CCN_AP50": {
+    "difference": 0.023477378610371247,
+    "ci95": [
+     0.01428436171540047,
+     0.0391949532927176
+    ],
+    "share_not_above_zero": 0.0
+   }
+  }
+ },
+ "primary_model": "BR2_full_refined",
+ "best_yolo_on_valid": "yolov8s_full1280",
+ "trained_on": {
+  "BR2": "train labels of round 2",
+  "BR3": "current train labels (round 3)",
+  "yolov8s": "current train labels (round 3)",
+  "yolo11s": "current train labels (round 3)",
+  "yolo26s": "current train labels (round 3)"
+ },
+ "label_counts": {
+  "train": {
+   "CCN": 1268,
+   "FEMALE-CCN": 3455
+  },
+  "valid": {
+   "CCN": 228,
+   "FEMALE-CCN": 762
+  },
+  "test": {
+   "CCN": 208,
+   "FEMALE-CCN": 840
+  }
+ },
+ "models": {
+  "BR2|valid": {
+   "epoch": 95,
+   "best_epoch": 95,
+   "best_ap50": 0.8652024968474901,
+   "sha256": "68c80b709b80722090be1afe7e5184eaf41f3a0124e7cdc9d71ca41113556c13",
+   "n_photos": 34
+  },
+  "BR3|valid": {
+   "epoch": 85,
+   "best_epoch": 85,
+   "best_ap50": 0.894401678032174,
+   "sha256": "e54ad7edb7bd7f6897313cba349bceeec963365fb5288247710b014777919de3",
+   "n_photos": 34
+  },
+  "yolov8s|valid": {
+   "sha256": "1ac92b8be8234fa998577b970e45ae8e6e5665d6d65b28fa7e66c3618c8ac959",
+   "n_photos": 34,
+   "ultralytics_best_epoch_row": {
+    "epoch": 15.0,
+    "time": 340.288,
+    "train/box_loss": 0.95208,
+    "train/seg_loss": 1.14581,
+    "train/cls_loss": 0.68923,
+    "train/dfl_loss": 0.92547,
+    "train/sem_loss": 0.0,
+    "metrics/precision(B)": 0.81094,
+    "metrics/recall(B)": 0.7908,
+    "metrics/mAP50(B)": 0.85876,
+    "metrics/mAP50-95(B)": 0.65411,
+    "metrics/precision(M)": 0.80744,
+    "metrics/recall(M)": 0.79013,
+    "metrics/mAP50(M)": 0.85762,
+    "metrics/mAP50-95(M)": 0.61498,
+    "val/box_loss": 0.93394,
+    "val/seg_loss": 1.13046,
+    "val/cls_loss": 0.84664,
+    "val/dfl_loss": 0.98001,
+    "val/sem_loss": 0.0,
+    "lr/pg0": 0.00143595,
+    "lr/pg1": 0.00143595,
+    "lr/pg2": 0.00143595
+   }
+  },
+  "yolo11s|valid": {
+   "sha256": "416437d200b8f01a1e713d8876abefd2a59553c796853d5fb9d528cfa226c48a",
+   "n_photos": 34,
+   "ultralytics_best_epoch_row": {
+    "epoch": 24.0,
+    "time": 585.393,
+    "train/box_loss": 0.86631,
+    "train/seg_loss": 1.08174,
+    "train/cls_loss": 0.6991,
+    "train/dfl_loss": 0.90336,
+    "train/sem_loss": 0.0,
+    "metrics/precision(B)": 0.75317,
+    "metrics/recall(B)": 0.79939,
+    "metrics/mAP50(B)": 0.85211,
+    "metrics/mAP50-95(B)": 0.65971,
+    "metrics/precision(M)": 0.84385,
+    "metrics/recall(M)": 0.71921,
+    "metrics/mAP50(M)": 0.84983,
+    "metrics/mAP50-95(M)": 0.60246,
+    "val/box_loss": 0.95792,
+    "val/seg_loss": 1.09092,
+    "val/cls_loss": 0.93409,
+    "val/dfl_loss": 0.97878,
+    "val/sem_loss": 0.0,
+    "lr/pg0": 0.00128742,
+    "lr/pg1": 0.00128742,
+    "lr/pg2": 0.00128742
+   }
+  },
+  "yolo26s|valid": {
+   "sha256": "d3e24f36e1ef2f5758cfe2c1eb8893f79e0b8c069c976813368c54f763888d97",
+   "n_photos": 34,
+   "ultralytics_best_epoch_row": {
+    "epoch": 48.0,
+    "time": 1783.55,
+    "train/box_loss": 1.01923,
+    "train/seg_loss": 1.05059,
+    "train/cls_loss": 0.65788,
+    "train/l1_loss": 0.00126,
+    "train/sem_loss": 0.77486,
+    "metrics/precision(B)": 0.85358,
+    "metrics/recall(B)": 0.75245,
+    "metrics/mAP50(B)": 0.85954,
+    "metrics/mAP50-95(B)": 0.66749,
+    "metrics/precision(M)": 0.84968,
+    "metrics/recall(M)": 0.74576,
+    "metrics/mAP50(M)": 0.85644,
+    "metrics/mAP50-95(M)": 0.6039,
+    "val/box_loss": 1.00219,
+    "val/seg_loss": 1.07079,
+    "val/cls_loss": 0.7862,
+    "val/l1_loss": 0.00151,
+    "val/sem_loss": 0.0,
+    "lr/pg0": 0.000891345,
+    "lr/pg1": 0.000891345,
+    "lr/pg2": 0.000891345
+   }
+  }
+ },
+ "A_refiner": {
+  "plain": {
+   "path": "/content/drive/MyDrive/CCN_CystStarNet/runs/star/A_merged/refiner_plain_best.pt",
+   "sha256": "0c5e0867b87977dcb916d09635237e9a802639ddd8d154c57a19beb1a4a52ddc",
+   "epoch": 35,
+   "selection_metric": "mask_AP50_95",
+   "best_metric": 0.7383934982340777
+  },
+  "prior": {
+   "path": "/content/drive/MyDrive/CCN_CystStarNet/runs/star/A_merged/refiner_prior_best.pt",
+   "sha256": "50cd4712915f2fd7a2700ee39d2902d0296aeceaeb9434c12dfd09f13f2e7d91",
+   "epoch": 40,
+   "selection_metric": "mask_AP50_95",
+   "best_metric": 0.7362453577114066
+  }
+ },
+ "yolo_args_different_from_earlier_runs": {
+  "yolov8s": {},
+  "yolo11s": {},
+  "yolo26s": {}
+ },
+ "reproduction_of_2026_11_17": {
+  "expected": {
+   "BR2_full_refined": {
+    "mask_mAP50_95": 0.7078,
+    "CCN_mask_AP50": 0.869,
+    "FEMALE_mask_AP50": 0.9156
+   },
+   "BR3_full_refined": {
+    "mask_mAP50_95": 0.7049,
+    "CCN_mask_AP50": 0.871,
+    "FEMALE_mask_AP50": 0.9175
+   }
+  },
+  "difference": {
+   "BR2_full_refined": {
+    "mask_mAP50_95": 0.0,
+    "CCN_mask_AP50": -0.0,
+    "FEMALE_mask_AP50": 0.0
+   },
+   "BR3_full_refined": {
+    "mask_mAP50_95": -0.0,
+    "CCN_mask_AP50": 0.0,
+    "FEMALE_mask_AP50": -0.0
+   }
+  }
+ },
+ "n_boot": 2000,
+ "seeds": {
+  "CystStarNet": 42,
+  "YOLO": 0
+ },
+ "evaluator": "cyststar_v4.tiling.coco_evaluate (whole photo, maxDets 100)",
+ "note": "valid is the selection split (epochs, count thresholds and the adopted model were chosen on it), so these numbers are optimistic; they are not the performance claim. One training seed each. The YOLO rows are trained on the round-3 train labels, as BR3; BR2 on the round-2 train labels."
+}

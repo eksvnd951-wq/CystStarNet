@@ -1,0 +1,366 @@
+{
+ "protocol": "Inference time, parameters and FLOPs of CystStarNet (coarse, selective and full refinement) and YOLO-seg models.\n\nProtocol (2026-11-20)\n- Same photos, same device, batch 1. Photos are decoded into memory first, so disk reads and JPEG decoding are left\n  out for every model. No labels are read: timing makes no accuracy claim, and only valid photos are used.\n- Each configuration first runs ``--warmup`` photos untimed, then every photo ``--repeats`` times. CUDA work is\n  synchronised before each clock read. Reported: mean, median and interquartile range of seconds per photo.\n- Two output settings:\n  * evaluation: the setting of the accuracy tables (score floor 0.001, at most 300 candidates per photo);\n  * counting: only detections at or above the per-class count thresholds chosen on valid (``final_valid.json``).\n- CystStarNet boundary refinement (prior refiner of run A, as in the paper) on three candidate sets of the\n  evaluation setting: all candidates, candidates with score >= 0.10, and the counted detections.\n- ``model only``: one forward pass of the network (CystStarNet: the full photo; YOLO: Ultralytics' own inference\n  time at imgsz 1280), without decoding or masks.\nFLOPs come from ``torch.utils.flop_counter`` (2 FLOPs per multiply-add) on the input size each model sees.",
+ "device": "cuda",
+ "device_name": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "ultralytics": "8.4.208",
+ "threads": 1,
+ "cpu_count": 8,
+ "split": "valid",
+ "photos": 34,
+ "repeats": 3,
+ "warmup": 3,
+ "selective_score": 0.1,
+ "count_thresholds": {
+  "yolov8s": {
+   "CCN": 0.4,
+   "FEMALE-CCN": 0.55
+  },
+  "yolo11s": {
+   "CCN": 0.59,
+   "FEMALE-CCN": 0.4
+  },
+  "yolo26s": {
+   "CCN": 0.29,
+   "FEMALE-CCN": 0.32
+  },
+  "BR2": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "yolov8n": {
+   "CCN": 0.41,
+   "FEMALE-CCN": 0.43
+  },
+  "yolo11n": {
+   "CCN": 0.37,
+   "FEMALE-CCN": 0.49
+  },
+  "yolo26n": {
+   "CCN": 0.31,
+   "FEMALE-CCN": 0.35
+  }
+ },
+ "time": "2026-11-20 03:46:58",
+ "models": {
+  "BR2": {
+   "checkpoint": {
+    "epoch": 95,
+    "best_epoch": 95,
+    "sha256": "68c80b709b80722090be1afe7e5184eaf41f3a0124e7cdc9d71ca41113556c13"
+   },
+   "params": 4316472,
+   "input_hw": [
+    1536,
+    2048
+   ],
+   "gflops": 341.94,
+   "refiner_gflops_per_candidate": 1.35,
+   "candidates_per_photo": {
+    "evaluation": 300.0,
+    "score010": 63.7,
+    "counted": 29.1,
+    "counting": 29.1
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.1891,
+     "median_s": 0.1901,
+     "q25_s": 0.1881,
+     "q75_s": 0.1908,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.183,
+     "median_s": 0.1832,
+     "q25_s": 0.172,
+     "q75_s": 0.1914,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.4141,
+     "median_s": 0.4122,
+     "q25_s": 0.4053,
+     "q75_s": 0.4216,
+     "n": 102
+    },
+    "refine_all": {
+     "mean_s": 7.8073,
+     "median_s": 7.7245,
+     "q25_s": 7.6568,
+     "q75_s": 7.9841,
+     "n": 102
+    },
+    "refine_score010": {
+     "mean_s": 1.6636,
+     "median_s": 1.5024,
+     "q25_s": 1.1269,
+     "q75_s": 2.2585,
+     "n": 102
+    },
+    "refine_counted": {
+     "mean_s": 0.7677,
+     "median_s": 0.7234,
+     "q25_s": 0.2847,
+     "q75_s": 1.2143,
+     "n": 102
+    },
+    "evaluation+refine_all": {
+     "mean_s": 8.2213,
+     "median_s": 8.1425,
+     "q25_s": 8.0742,
+     "q75_s": 8.3941,
+     "n": 102
+    },
+    "evaluation+refine_score010": {
+     "mean_s": 2.0777,
+     "median_s": 1.9138,
+     "q25_s": 1.532,
+     "q75_s": 2.6783,
+     "n": 102
+    },
+    "evaluation+refine_counted": {
+     "mean_s": 1.1818,
+     "median_s": 1.1406,
+     "q25_s": 0.6949,
+     "q75_s": 1.6286,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 933.0,
+   "threads_after": 1
+  },
+  "yolov8s": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolov8s/weights/best.pt",
+   "params": 11790870,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 119.76,
+   "candidates_per_photo": {
+    "evaluation": 204.1,
+    "counting": 30.7
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0258,
+     "median_s": 0.0255,
+     "q25_s": 0.0251,
+     "q75_s": 0.026,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1451,
+     "median_s": 0.1381,
+     "q25_s": 0.0777,
+     "q75_s": 0.2084,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.7366,
+     "median_s": 0.7647,
+     "q25_s": 0.5753,
+     "q75_s": 0.9892,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2312.4,
+   "threads_after": 1
+  },
+  "yolo11s": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolo11s/weights/best.pt",
+   "params": 10083062,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 99.45,
+   "candidates_per_photo": {
+    "evaluation": 217.6,
+    "counting": 29.0
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.026,
+     "median_s": 0.0258,
+     "q25_s": 0.0254,
+     "q75_s": 0.0261,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1358,
+     "median_s": 0.1281,
+     "q25_s": 0.0746,
+     "q75_s": 0.2015,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.777,
+     "median_s": 0.8908,
+     "q25_s": 0.5896,
+     "q75_s": 1.0443,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2288.0,
+   "threads_after": 1
+  },
+  "yolo26s": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolo26s/weights/best.pt",
+   "params": 11435366,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 112.37,
+   "candidates_per_photo": {
+    "evaluation": 198.9,
+    "counting": 29.1
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0277,
+     "median_s": 0.0276,
+     "q25_s": 0.0271,
+     "q75_s": 0.0279,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1292,
+     "median_s": 0.1255,
+     "q25_s": 0.0558,
+     "q75_s": 0.1914,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.7152,
+     "median_s": 0.7461,
+     "q25_s": 0.543,
+     "q75_s": 0.8931,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2268.0,
+   "threads_after": 1
+  },
+  "yolov8n": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolov8n/weights/best.pt",
+   "params": 3391014,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 35.69,
+   "candidates_per_photo": {
+    "evaluation": 201.8,
+    "counting": 28.0
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0113,
+     "median_s": 0.0109,
+     "q25_s": 0.0109,
+     "q75_s": 0.0114,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1093,
+     "median_s": 0.1073,
+     "q25_s": 0.0393,
+     "q75_s": 0.1664,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.7027,
+     "median_s": 0.76,
+     "q25_s": 0.5098,
+     "q75_s": 0.9355,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2274.7,
+   "threads_after": 1
+  },
+  "yolo11n": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolo11n/weights/best.pt",
+   "params": 2857894,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 29.46,
+   "candidates_per_photo": {
+    "evaluation": 148.6,
+    "counting": 28.1
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.013,
+     "median_s": 0.0126,
+     "q25_s": 0.0119,
+     "q75_s": 0.014,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1155,
+     "median_s": 0.1108,
+     "q25_s": 0.0428,
+     "q75_s": 0.1837,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.5237,
+     "median_s": 0.5148,
+     "q25_s": 0.386,
+     "q75_s": 0.6576,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2097.9,
+   "threads_after": 1
+  },
+  "yolo26n": {
+   "weights": "/content/drive/MyDrive/CCN_CystStarNet/runs/yolo/r3_yolo26n/weights/best.pt",
+   "params": 3083302,
+   "input_hw": [
+    960,
+    1280
+   ],
+   "gflops": 31.42,
+   "candidates_per_photo": {
+    "evaluation": 158.9,
+    "counting": 28.3
+   },
+   "seconds": {
+    "model_only": {
+     "mean_s": 0.0142,
+     "median_s": 0.0138,
+     "q25_s": 0.0134,
+     "q75_s": 0.0147,
+     "n": 102
+    },
+    "counting": {
+     "mean_s": 0.1145,
+     "median_s": 0.1185,
+     "q25_s": 0.0422,
+     "q75_s": 0.1804,
+     "n": 102
+    },
+    "evaluation": {
+     "mean_s": 0.5609,
+     "median_s": 0.5916,
+     "q25_s": 0.4201,
+     "q75_s": 0.6794,
+     "n": 102
+    }
+   },
+   "peak_gpu_memory_mb": 2082.5,
+   "threads_after": 1
+  }
+ }
+}

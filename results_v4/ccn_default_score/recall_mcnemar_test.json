@@ -1,0 +1,124 @@
+{
+ "CCN": {
+  "labels": 208,
+  "models": {
+   "D8": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 126,
+    "only_CystStarNet": 34,
+    "only_model": 5,
+    "p_value": 2.4299079086631536e-06,
+    "p_holm": 9.719631634652615e-06
+   },
+   "D11": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 137,
+    "only_CystStarNet": 24,
+    "only_model": 6,
+    "p_value": 0.0014309063553810122,
+    "p_holm": 0.0016427906230092049
+   },
+   "D26": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 135,
+    "only_CystStarNet": 27,
+    "only_model": 7,
+    "p_value": 0.0008213953115046024,
+    "p_holm": 0.0016427906230092049
+   },
+   "D8n": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 119,
+    "only_CystStarNet": 40,
+    "only_model": 4,
+    "p_value": 1.7051434042514302e-08,
+    "p_holm": 1.0230860425508581e-07
+   },
+   "D11n": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 123,
+    "only_CystStarNet": 36,
+    "only_model": 4,
+    "p_value": 1.8570244719740003e-07,
+    "p_holm": 9.285122359870002e-07
+   },
+   "D26n": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 134,
+    "only_CystStarNet": 27,
+    "only_model": 6,
+    "p_value": 0.0003240634687244892,
+    "p_holm": 0.0009721904061734676
+   },
+   "DSD": {
+    "found_by_CystStarNet": 155,
+    "found_by_model": 103,
+    "only_CystStarNet": 57,
+    "only_model": 5,
+    "p_value": 3.0655256978706635e-12,
+    "p_holm": 2.1458679885094645e-11
+   }
+  }
+ },
+ "FEMALE-CCN": {
+  "labels": 840,
+  "models": {
+   "D8": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 721,
+    "only_CystStarNet": 39,
+    "only_model": 40,
+    "p_value": 1.0,
+    "p_holm": 1.0
+   },
+   "D11": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 719,
+    "only_CystStarNet": 38,
+    "only_model": 37,
+    "p_value": 1.0,
+    "p_holm": 1.0
+   },
+   "D26": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 740,
+    "only_CystStarNet": 23,
+    "only_model": 43,
+    "p_value": 0.01865726035402101,
+    "p_holm": 0.11194356212412605
+   },
+   "D8n": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 707,
+    "only_CystStarNet": 51,
+    "only_model": 38,
+    "p_value": 0.20311681873649565,
+    "p_holm": 1.0
+   },
+   "D11n": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 714,
+    "only_CystStarNet": 47,
+    "only_model": 41,
+    "p_value": 0.594288295146939,
+    "p_holm": 1.0
+   },
+   "D26n": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 725,
+    "only_CystStarNet": 38,
+    "only_model": 43,
+    "p_value": 0.6569924675863577,
+    "p_holm": 1.0
+   },
+   "DSD": {
+    "found_by_CystStarNet": 720,
+    "found_by_model": 656,
+    "only_CystStarNet": 93,
+    "only_model": 29,
+    "p_value": 5.2086131450362435e-09,
+    "p_holm": 3.6460292015253704e-08
+   }
+  }
+ }
+}

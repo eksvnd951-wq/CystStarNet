@@ -1,0 +1,30 @@
+{
+ "schema": "ccn.round3_labels.v1",
+ "train": {
+  "CCN": 1268,
+  "FEMALE-CCN": 3455
+ },
+ "valid": {
+  "CCN": 228,
+  "FEMALE-CCN": 762
+ },
+ "round2_train": {
+  "CCN": 1322,
+  "FEMALE-CCN": 3401
+ },
+ "round2_valid": {
+  "CCN": 226,
+  "FEMALE-CCN": 764
+ },
+ "class_changed_since_round2": {
+  "train": {
+   "0->1": 78,
+   "1->0": 24
+  },
+  "valid": {
+   "0->1": 13,
+   "1->0": 15
+  }
+ },
+ "decisions_sha256": "98491db06c3c775a5e43be695d4ca62bdb5bebf618c525c6c8baa2488dff66f7"
+}

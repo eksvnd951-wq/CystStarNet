@@ -1,0 +1,54 @@
+{
+ "split": "valid",
+ "note": "local CPU re-inference of the Colab weights; agnostic = tiling.merge_classes (IoU 0.5), as ccn_star.evaluate_split",
+ "arms": {
+  "full1280": {
+   "n_photos": 34,
+   "seconds_per_photo_cpu": 2.51,
+   "two_class_segm_here": {
+    "mAP50": 0.7774522213846508,
+    "mAP75": 0.734528146938494,
+    "mAP50_95": 0.6119089834268422
+   },
+   "two_class_segm_colab": {
+    "mAP50": 0.7774522213846508,
+    "mAP75": 0.734528146938494,
+    "mAP50_95": 0.6119089834268422
+   },
+   "agnostic_segm": {
+    "mAP50": 0.8647710329999881,
+    "mAP75": 0.820041067787735,
+    "mAP50_95": 0.6878091130675758
+   },
+   "agnostic_bbox": {
+    "mAP50": 0.8609882898431056,
+    "mAP75": 0.8028559100373355,
+    "mAP50_95": 0.6720451159780287
+   }
+  },
+  "tiles1024": {
+   "n_photos": 34,
+   "seconds_per_photo_cpu": 3.12,
+   "two_class_segm_here": {
+    "mAP50": 0.7755306365841769,
+    "mAP75": 0.7264784611206835,
+    "mAP50_95": 0.6168029264885166
+   },
+   "two_class_segm_colab": {
+    "mAP50": 0.7755306365841769,
+    "mAP75": 0.7264784611206835,
+    "mAP50_95": 0.6168029264885166
+   },
+   "agnostic_segm": {
+    "mAP50": 0.8772176344969752,
+    "mAP75": 0.8389565144418776,
+    "mAP50_95": 0.70812635662651
+   },
+   "agnostic_bbox": {
+    "mAP50": 0.876300341139072,
+    "mAP75": 0.8243541890538233,
+    "mAP50_95": 0.7135204544269926
+   }
+  }
+ }
+}

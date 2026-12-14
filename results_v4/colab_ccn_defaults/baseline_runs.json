@@ -1,0 +1,10 @@
+{
+ "units": [
+  "yolo",
+  "stardist"
+ ],
+ "saved": {
+  "yolo": true,
+  "stardist": true
+ }
+}

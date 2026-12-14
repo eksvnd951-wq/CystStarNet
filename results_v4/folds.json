@@ -1,0 +1,2070 @@
+{
+  "schema": "cyststar_v4.folds.v1",
+  "split": "train",
+  "n_folds": 3,
+  "session_gap_seconds": 120.0,
+  "assignment_method": "exhaustive",
+  "dataset_fingerprint": "24188ebebed251542d0ab6991962c7ca3a4c0dc48f832c3d8ddb610bfeb25213",
+  "grouping_rule": {
+    "kakao": "KakaoTalk_YYYYMMDD_HHMMSSmmm_NN -> bundle key before _NN",
+    "time": "YYYYMMDD_HHMMSS sorted; consecutive gap <= 120 s joins one session",
+    "bridges": "valid/test captures join the time chain but are never assigned a fold",
+    "merge_kinds": false,
+    "roboflow_suffix_ignored": true
+  },
+  "n_bridge_captures": {
+    "valid": 46,
+    "test": 24
+  },
+  "balance_objective": "minimise fold object-count spread, then image-count spread; deterministic",
+  "images": [
+    {
+      "file_name": "20260820_151427_jpg.rf.fb4ec49a28e0363e7bb5231252c3c9e5.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 15,
+      "image_id": 1
+    },
+    {
+      "file_name": "20260820_151513_jpg.rf.5eb48364e6138cdb1277007312da2f50.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 2
+    },
+    {
+      "file_name": "20260820_151540_jpg.rf.755366370e8b0e59801c7b080fb03cdb.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 3
+    },
+    {
+      "file_name": "20260820_151604_jpg.rf.7223a34c24e1f955f99c954e8ce854b3.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 4
+    },
+    {
+      "file_name": "20260820_151627_jpg.rf.791687568fef88c0e7898fb8cacce44b.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 5
+    },
+    {
+      "file_name": "20260820_151837_jpg.rf.9e0cf8f106fc24e87c51ece05aba4059.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 6
+    },
+    {
+      "file_name": "20260820_151941_jpg.rf.bcb6719caeff7b9c417360cfa5046f97.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 7
+    },
+    {
+      "file_name": "20260820_152020_jpg.rf.ef3b01baeba9a45574680b4e315bd77c.jpg",
+      "group": "session_20260820_151427",
+      "fold": 2,
+      "n_objects": 7,
+      "image_id": 8
+    },
+    {
+      "file_name": "20260820_152305_jpg.rf.59c0cdca9478bfd619ad7c6d7103380d.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 9
+    },
+    {
+      "file_name": "20260820_152330_jpg.rf.080f858dc49ef92170343d7f6f773468.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 13,
+      "image_id": 10
+    },
+    {
+      "file_name": "20260820_152347_jpg.rf.d0ece7d882889ff0719bfa28295b4d88.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 11
+    },
+    {
+      "file_name": "20260820_152612_jpg.rf.f7ba835ad721332be3eba9ec92ff5cfc.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 2,
+      "image_id": 12
+    },
+    {
+      "file_name": "20260820_152749_jpg.rf.f89292304538a02965a4db9eb17e84b0.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 13
+    },
+    {
+      "file_name": "20260820_152757_jpg.rf.674e40a28a526a050264d2918717c12b.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 14
+    },
+    {
+      "file_name": "20260820_152813_jpg.rf.64c03d7ebcce5fab482653d7c6771eaa.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 15
+    },
+    {
+      "file_name": "20260820_152823_jpg.rf.097c93ade1aeb5d994864b7de846a1e7.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 6,
+      "image_id": 16
+    },
+    {
+      "file_name": "20260820_152833_jpg.rf.eb49fce04b780d8691a0c35f512707fe.jpg",
+      "group": "session_20260820_152256",
+      "fold": 2,
+      "n_objects": 6,
+      "image_id": 17
+    },
+    {
+      "file_name": "20260820_153137_jpg.rf.370f42737a34f5f841ea4f2ac3c88d3f.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 18
+    },
+    {
+      "file_name": "20260820_153156_jpg.rf.0d8d3ead4c492326534eb6033f88885c.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 2,
+      "image_id": 19
+    },
+    {
+      "file_name": "20260820_153254_jpg.rf.a3637ac1916168bfc548d18b12810671.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 20
+    },
+    {
+      "file_name": "20260820_153344_jpg.rf.d5517efbbe6cbdf60b16cd74cc92ba5d.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 21
+    },
+    {
+      "file_name": "20260820_153439_jpg.rf.fa8a8c7f26bd964af99e81ed285b40c4.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 22
+    },
+    {
+      "file_name": "20260820_153458_jpg.rf.8fdbf592a94aba5acbaf7a7ca4e8315b.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 23
+    },
+    {
+      "file_name": "20260820_153514_jpg.rf.854efa6620b795ee41b09c436d45d495.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 24
+    },
+    {
+      "file_name": "20260820_153525_jpg.rf.52f04d4edd963b8cebdff44665a84c0d.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 25
+    },
+    {
+      "file_name": "20260820_153552_jpg.rf.a33410f863316665d0b5d5d0b1310931.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 2,
+      "image_id": 26
+    },
+    {
+      "file_name": "20260820_153632_jpg.rf.a5d6d3140ef9d07c8c913cf11da7c0eb.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 27
+    },
+    {
+      "file_name": "20260820_153710_jpg.rf.07e40408f44d8fd52fe09633bd4836ef.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 28
+    },
+    {
+      "file_name": "20260820_153717_jpg.rf.887c247a57388c86c6416659fcad84b9.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 29
+    },
+    {
+      "file_name": "20260820_153735_jpg.rf.7f963f06725cd9fdcc9d620b14361772.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 30
+    },
+    {
+      "file_name": "20260820_153755_jpg.rf.da91aab160d81727a1d3719a23ae49b6.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 31
+    },
+    {
+      "file_name": "20260820_154023_jpg.rf.f684634c0d60622356c265a840c33078.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 32
+    },
+    {
+      "file_name": "20260820_154029_jpg.rf.18cdae0813d332dac64ca5a969253e24.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 33
+    },
+    {
+      "file_name": "20260820_154046_jpg.rf.7bd2a84852d297bffb66b5fc34cad8ba.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 34
+    },
+    {
+      "file_name": "20260820_154149_jpg.rf.5a1dd742096026fa174c60f91eda9190.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 35
+    },
+    {
+      "file_name": "20260820_154225_jpg.rf.3f11962d71c85895f0b87856b0353741.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 3,
+      "image_id": 36
+    },
+    {
+      "file_name": "20260820_154232_jpg.rf.fe1ee2c3fdce943cead591b6267f8f3a.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 37
+    },
+    {
+      "file_name": "20260820_154243_jpg.rf.466a22127b8ccf8dd80fcf17e8317fca.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 38
+    },
+    {
+      "file_name": "20260820_154254_jpg.rf.b3b30e154128813da2c58649394a56ce.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 0,
+      "image_id": 39
+    },
+    {
+      "file_name": "20260820_154309_jpg.rf.bb42a394caf038471cf2aa58034eef31.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 12,
+      "image_id": 40
+    },
+    {
+      "file_name": "20260820_154316_jpg.rf.ef5c8cfec4246d55df5164ed4980a47b.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 41
+    },
+    {
+      "file_name": "20260820_154407_jpg.rf.11326d0171f95f4d1af823aca2d19d4a.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 7,
+      "image_id": 42
+    },
+    {
+      "file_name": "20260820_154424_jpg.rf.2244958842a797383546aed440398e54.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 43
+    },
+    {
+      "file_name": "20260820_154439_jpg.rf.3bc380b5b8d325e3ea6d1994ca012f64.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 13,
+      "image_id": 44
+    },
+    {
+      "file_name": "20260820_154507_jpg.rf.add8467a30eecde0c57b22efabf39bd9.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 45
+    },
+    {
+      "file_name": "20260820_154515_jpg.rf.6b787138832afc68ec73b11445a4b344.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 46
+    },
+    {
+      "file_name": "20260820_154547_jpg.rf.5aeca58914ab75e412257ad8471eb471.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 3,
+      "image_id": 47
+    },
+    {
+      "file_name": "20260820_154605_jpg.rf.a3b26b175708cfce7c2eeb331afb824e.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 48
+    },
+    {
+      "file_name": "20260820_154703_jpg.rf.8dcbd1ce70c453eeacd9e962a8d6092f.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 49
+    },
+    {
+      "file_name": "20260820_154714_jpg.rf.97829cc30663356d563324e831042d6f.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 50
+    },
+    {
+      "file_name": "20260820_154722_jpg.rf.fa081854d849d434b40415c555b4c0ce.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 51
+    },
+    {
+      "file_name": "20260820_154742_jpg.rf.8aab54646756d30961f6b40481749f16.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 3,
+      "image_id": 52
+    },
+    {
+      "file_name": "20260820_154757_jpg.rf.2d701231b6f80cdcbb5912fd33a71746.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 22,
+      "image_id": 53
+    },
+    {
+      "file_name": "20260820_154811_jpg.rf.52ae75c4c29ee06780e991525ef52076.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 18,
+      "image_id": 54
+    },
+    {
+      "file_name": "20260820_154828_jpg.rf.1e0959c975731e7bcaf528f41ea26eb4.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 55
+    },
+    {
+      "file_name": "20260820_154839_jpg.rf.8d511d6a5ca4a0115848119e79131b97.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 17,
+      "image_id": 56
+    },
+    {
+      "file_name": "20260820_154848_jpg.rf.a754d88fd66267e05b23f214eeae1d78.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 18,
+      "image_id": 57
+    },
+    {
+      "file_name": "20260820_154904_jpg.rf.68a7f90b4f23a9074f48bcb0583f03fd.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 21,
+      "image_id": 58
+    },
+    {
+      "file_name": "20260820_154914_jpg.rf.f602aa8027a7e069c1f0b0dcdbf9de47.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 20,
+      "image_id": 59
+    },
+    {
+      "file_name": "20260820_154935_jpg.rf.4e9000375ebd7d71e2ff0f7b07b96046.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 17,
+      "image_id": 60
+    },
+    {
+      "file_name": "20260820_154948_jpg.rf.7de82c881af7c7ba6db41e44babb7238.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 12,
+      "image_id": 61
+    },
+    {
+      "file_name": "20260820_155005_jpg.rf.0cf4ee30c2e62baf112d9e5d6c5bd5cf.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 24,
+      "image_id": 62
+    },
+    {
+      "file_name": "20260820_155054_jpg.rf.ab3488260cb1e297a4ecc81687ff5ea8.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 22,
+      "image_id": 63
+    },
+    {
+      "file_name": "20260820_155119_jpg.rf.86b80a8fb987f9bcc50e992dcf41c787.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 19,
+      "image_id": 64
+    },
+    {
+      "file_name": "20260820_155136_jpg.rf.bd82c1f64049ec14e73c83fefdef688e.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 11,
+      "image_id": 65
+    },
+    {
+      "file_name": "20260820_155157_jpg.rf.bd2c5aeb0d13ea2d086af9dcd2b84fa1.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 12,
+      "image_id": 66
+    },
+    {
+      "file_name": "20260820_155209_jpg.rf.c77b5f75ff58cafbb512ee98e0d4b94c.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 67
+    },
+    {
+      "file_name": "20260820_155222_jpg.rf.0cd0ef28d3f0e8d226f8692ca7f922f3.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 68
+    },
+    {
+      "file_name": "20260820_155229_jpg.rf.eb15e2bb0e1e138a4e3dd759243b051e.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 3,
+      "image_id": 69
+    },
+    {
+      "file_name": "20260820_155312_jpg.rf.19f046656a3b6320bee1e4873ed59e8a.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 3,
+      "image_id": 70
+    },
+    {
+      "file_name": "20260820_155356_jpg.rf.3e8689909f2932f79eba9d5143b7d6ae.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 71
+    },
+    {
+      "file_name": "20260820_155420_jpg.rf.bc4f2ad22b70c9ff46267b4e9f779100.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 14,
+      "image_id": 72
+    },
+    {
+      "file_name": "20260820_155542_jpg.rf.bbedfd329d40fa2af6bb6d498812f3ab.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 11,
+      "image_id": 73
+    },
+    {
+      "file_name": "20260820_155611_jpg.rf.318ca6c6c7a2d6989f14abb6bd153d53.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 13,
+      "image_id": 74
+    },
+    {
+      "file_name": "20260820_155624_jpg.rf.99ed846f4b1a2f6d994ecd38d445060a.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 10,
+      "image_id": 75
+    },
+    {
+      "file_name": "20260820_155634_jpg.rf.ebfac032a15797ab7a1d9b4c888bf0e6.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 10,
+      "image_id": 76
+    },
+    {
+      "file_name": "20260820_155640_jpg.rf.34addf8f75647f7d4d7242451b288878.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 7,
+      "image_id": 77
+    },
+    {
+      "file_name": "20260820_155719_jpg.rf.a92d5d1c8ca3976528fd0369328bdd0d.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 15,
+      "image_id": 78
+    },
+    {
+      "file_name": "20260820_155725_jpg.rf.ca2570e8c6e718bb041e6297195b14f3.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 15,
+      "image_id": 79
+    },
+    {
+      "file_name": "20260820_155744_jpg.rf.2a2cfceed3204446e4be6ac7760e674d.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 80
+    },
+    {
+      "file_name": "20260820_155754_jpg.rf.928ff6a28df910fe7be95d1180d17ddc.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 7,
+      "image_id": 81
+    },
+    {
+      "file_name": "20260820_155848_jpg.rf.e7d34b494983969ead4ee33461b5ec20.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 82
+    },
+    {
+      "file_name": "20260820_155930_jpg.rf.b170f7551633d3e13b669c189df85417.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 12,
+      "image_id": 83
+    },
+    {
+      "file_name": "20260820_160009_jpg.rf.b6eb8aa7cfa386f32304d43f075345f3.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 8,
+      "image_id": 84
+    },
+    {
+      "file_name": "20260820_160021_jpg.rf.f0f04d9c7370b219985774d269d78784.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 19,
+      "image_id": 85
+    },
+    {
+      "file_name": "20260820_160105_jpg.rf.f32bcfb87b0cdf7735e566b89ac77a76.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 15,
+      "image_id": 86
+    },
+    {
+      "file_name": "20260820_160113_jpg.rf.5752006487d498431cf66d941578e50c.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 12,
+      "image_id": 87
+    },
+    {
+      "file_name": "20260820_160120_jpg.rf.7c22d5ba86450cd1c7ba4b32a7446dd7.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 11,
+      "image_id": 88
+    },
+    {
+      "file_name": "20260820_160127_jpg.rf.4bc4895fae36553191c30a16cc39e4d6.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 6,
+      "image_id": 89
+    },
+    {
+      "file_name": "20260820_160133_jpg.rf.d94276bc08c6f2f309a564b5c45290a4.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 7,
+      "image_id": 90
+    },
+    {
+      "file_name": "20260820_160140_jpg.rf.9f8c377fe68bf2ba892e1de868a500c6.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 14,
+      "image_id": 91
+    },
+    {
+      "file_name": "20260820_160155_jpg.rf.8097e7a3e314e823c75b02fd28ea6ad8.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 11,
+      "image_id": 92
+    },
+    {
+      "file_name": "20260820_160200_jpg.rf.0d154b12a1157abcd2ab0fe1710b5b0d.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 7,
+      "image_id": 93
+    },
+    {
+      "file_name": "20260820_160213_jpg.rf.6394092bf3361755c69f2fdc41b456af.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 11,
+      "image_id": 94
+    },
+    {
+      "file_name": "20260820_160221_jpg.rf.7d736582d8bea81046c188ae20b173fe.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 95
+    },
+    {
+      "file_name": "20260820_160243_jpg.rf.f848525a13339cd1e198a2da65c7d5c2.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 4,
+      "image_id": 96
+    },
+    {
+      "file_name": "20260820_160308_jpg.rf.ae2d7926e285de3fb0613eefa01aaa4e.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 10,
+      "image_id": 97
+    },
+    {
+      "file_name": "20260820_160324_jpg.rf.54974c5fafd2ea5b2c47ec11ffa886b3.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 9,
+      "image_id": 98
+    },
+    {
+      "file_name": "20260820_160342_jpg.rf.cd980c91b9ecc42241c0bdd322374d16.jpg",
+      "group": "session_20260820_153137",
+      "fold": 0,
+      "n_objects": 5,
+      "image_id": 99
+    },
+    {
+      "file_name": "20260820_160634_jpg.rf.71863a0d0e672a189a35e47c9184ff59.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 9,
+      "image_id": 100
+    },
+    {
+      "file_name": "20260820_160653_jpg.rf.21829ea8113db76bceff5b5ff9cfcba5.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 12,
+      "image_id": 101
+    },
+    {
+      "file_name": "20260820_160700_jpg.rf.b8b619e4bf922f760fd1d64a0a684f8f.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 8,
+      "image_id": 102
+    },
+    {
+      "file_name": "20260820_160708_jpg.rf.f50812e62fd1a94f1cd9a6732af19d8a.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 9,
+      "image_id": 103
+    },
+    {
+      "file_name": "20260820_160717_jpg.rf.636862b510927923e9baadf3f30299e6.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 7,
+      "image_id": 104
+    },
+    {
+      "file_name": "20260820_160726_jpg.rf.722f0c542afd16c06ca110048ee7fc70.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 13,
+      "image_id": 105
+    },
+    {
+      "file_name": "20260820_160758_jpg.rf.4caf72b2cae4dcbc2c0f286fc50c534b.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 24,
+      "image_id": 106
+    },
+    {
+      "file_name": "20260820_160816_jpg.rf.6129b426cf7c2c32974b360041600625.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 107
+    },
+    {
+      "file_name": "20260820_160826_jpg.rf.48d92916e19bc67acf32c000b6a94c98.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 23,
+      "image_id": 108
+    },
+    {
+      "file_name": "20260820_160843_jpg.rf.5d6adf28068aef3f2c295bda4685c0ae.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 12,
+      "image_id": 109
+    },
+    {
+      "file_name": "20260820_160924_jpg.rf.54c7458b1749b62b5e49e63d4afb4ea2.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 29,
+      "image_id": 110
+    },
+    {
+      "file_name": "20260820_160931_jpg.rf.82a23ad5da9c23ea64a150138328a475.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 4,
+      "image_id": 111
+    },
+    {
+      "file_name": "20260820_160938_jpg.rf.9e1b86adfa8b1922e2df55cf135bd2cb.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 112
+    },
+    {
+      "file_name": "20260820_160944_jpg.rf.77a44f7748b34db6448e5d16b172ff98.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 18,
+      "image_id": 113
+    },
+    {
+      "file_name": "20260820_161024_jpg.rf.46bba3490206bd924b0c1d7fb5912fc6.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 7,
+      "image_id": 114
+    },
+    {
+      "file_name": "20260820_161054_jpg.rf.10b79faff3fa7798f2730d56af2964ab.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 25,
+      "image_id": 115
+    },
+    {
+      "file_name": "20260820_161105_jpg.rf.cd5c03d49d37f7c099fb789f607dd340.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 116
+    },
+    {
+      "file_name": "20260820_161117_jpg.rf.2d5dd8f428a1b4a1281de26ed1d329da.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 10,
+      "image_id": 117
+    },
+    {
+      "file_name": "20260820_161133_jpg.rf.532609ba290151872632689d183713b5.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 21,
+      "image_id": 118
+    },
+    {
+      "file_name": "20260820_161142_jpg.rf.e5e60f4f1d0d40e49e2819fda7f4a6a1.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 14,
+      "image_id": 119
+    },
+    {
+      "file_name": "20260820_161151_jpg.rf.0664466284019933eec061b012ac85a4.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 13,
+      "image_id": 120
+    },
+    {
+      "file_name": "20260820_161200_jpg.rf.9640f8bf48d97ea2521f700dc8fa63a3.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 24,
+      "image_id": 121
+    },
+    {
+      "file_name": "20260820_161225_jpg.rf.c4780ec710c6f77f9bd1c2a02372a608.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 15,
+      "image_id": 122
+    },
+    {
+      "file_name": "20260820_161240_jpg.rf.59a9bc37f3d6841bd0e8f9720f9ac2c4.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 21,
+      "image_id": 123
+    },
+    {
+      "file_name": "20260820_161247_jpg.rf.1fd3caf870a7848ce9f197f62464c1a5.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 15,
+      "image_id": 124
+    },
+    {
+      "file_name": "20260820_161327_jpg.rf.adf3a4247a491f57e7a3bfaefa57f09b.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 125
+    },
+    {
+      "file_name": "20260820_161354_jpg.rf.b0463526ebd06bc57540d18d9d07aea6.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 22,
+      "image_id": 126
+    },
+    {
+      "file_name": "20260820_161424_jpg.rf.b04e700b5e9133f109aa11855ea22f4b.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 15,
+      "image_id": 127
+    },
+    {
+      "file_name": "20260820_161441_jpg.rf.23d65d10e9c13198d9c223b21b6b5487.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 16,
+      "image_id": 128
+    },
+    {
+      "file_name": "20260820_161448_jpg.rf.67d956bad92d4327ec4dcd18a26cbea1.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 14,
+      "image_id": 129
+    },
+    {
+      "file_name": "20260820_161529_jpg.rf.65245f9716fa8c9db7c7b814b9b7e2eb.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 16,
+      "image_id": 130
+    },
+    {
+      "file_name": "20260820_161537_jpg.rf.d66172ed6d7743bd3725c29e96dd6e99.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 23,
+      "image_id": 131
+    },
+    {
+      "file_name": "20260820_161554_jpg.rf.acbd1fdab7f0d4d58e9daafca2c4a201.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 16,
+      "image_id": 132
+    },
+    {
+      "file_name": "20260820_161622_jpg.rf.caa4929001ea1d110e19fd43e48dea61.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 19,
+      "image_id": 133
+    },
+    {
+      "file_name": "20260820_161634_jpg.rf.1e16b7a6a6ec38a41f473ee580aa11cc.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 18,
+      "image_id": 134
+    },
+    {
+      "file_name": "20260820_161730_jpg.rf.41097c9406dbc202c2822000b7457962.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 8,
+      "image_id": 135
+    },
+    {
+      "file_name": "20260820_161808_jpg.rf.9550cef95e20efbecdf075b22b3c43c9.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 15,
+      "image_id": 136
+    },
+    {
+      "file_name": "20260820_161823_jpg.rf.349a9c9195d6d3b015fe04962ac826af.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 13,
+      "image_id": 137
+    },
+    {
+      "file_name": "20260820_161830_jpg.rf.638500f4f50ce159370ba49985787d6e.jpg",
+      "group": "session_20260820_160634",
+      "fold": 1,
+      "n_objects": 27,
+      "image_id": 138
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_02_jpg.rf.444d9b89d9553caa153e337c7dfea198.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 5,
+      "image_id": 139
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_03_jpg.rf.b83970f600fe6b9cf19b28e3268a22f7.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 2,
+      "image_id": 140
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_04_jpg.rf.f1134971a8768ba985f9737e4fffe995.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 15,
+      "image_id": 141
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_07_jpg.rf.a42c49924f96a28b90046ddbbac6a24a.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 6,
+      "image_id": 142
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_08_jpg.rf.92c76cb2104a7dbfb9362260530cd312.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 143
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_09_jpg.rf.e017ec57cf8fb5130c5df36da35cdce0.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 9,
+      "image_id": 144
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_10_jpg.rf.00d60433f4b2d74888ec7e65bd131826.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 11,
+      "image_id": 145
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_11_jpg.rf.abdb9abac94b7bc5792d91844aba6b27.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 13,
+      "image_id": 146
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_12_jpg.rf.39784a3ffd12adc3f34cf35442ad47b5.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 10,
+      "image_id": 147
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_14_jpg.rf.4248b4b042e304f9e66608e390eb469d.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 33,
+      "image_id": 148
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_15_jpg.rf.ac0f2364daeab7546527e84b5d513726.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 10,
+      "image_id": 149
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_16_jpg.rf.7822020bec5a418bc93e873c8886fe32.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 23,
+      "image_id": 150
+    },
+    {
+      "file_name": "KakaoTalk_20260803_103220550_17_jpg.rf.5bd2b5231baea7a26a89d07bda033ecf.jpg",
+      "group": "KakaoTalk_20260803_103220550",
+      "fold": 1,
+      "n_objects": 24,
+      "image_id": 151
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_01_jpg.rf.18821bd4fc16a6f48af2f8a85444d450.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 7,
+      "image_id": 152
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_02_jpg.rf.985cac7860523ef889520e4e9b74723d.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 1,
+      "image_id": 153
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_03_jpg.rf.bad7c5376d14fbf64d8ef32c218c61cc.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 154
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_04_jpg.rf.bf44b3f2b96c5dda6dbf8cf9561dbdb7.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 16,
+      "image_id": 155
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_06_jpg.rf.cfb4de1c821e18b491f69d24fba72d40.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 12,
+      "image_id": 156
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_07_jpg.rf.f545cb6616f0317d13a4752d700a7c62.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 15,
+      "image_id": 157
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_08_jpg.rf.ab398066aa9aafc4ab5be5a6845f83cf.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 15,
+      "image_id": 158
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_09_jpg.rf.c87324d005fd6a6e5e63b6ce743574bd.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 159
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_10_jpg.rf.a2307089cd80be800865097c85879f60.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 160
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_11_jpg.rf.f8063cad76d8837eb634f7cb2754f697.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 161
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_12_jpg.rf.d7335d24840cbc226d9e28821ad32ea9.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 162
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_13_jpg.rf.81ef237f852238472fe67b4a05778e68.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 20,
+      "image_id": 163
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_14_jpg.rf.c91a0e2afce06781d6d8b75e470f700a.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 25,
+      "image_id": 164
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_15_jpg.rf.057bc3669cd49f1a7e0f36b97159999c.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 7,
+      "image_id": 165
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_16_jpg.rf.90a71618bea83b29fd05c2d10a885fb0.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 6,
+      "image_id": 166
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_17_jpg.rf.e171878514daac4656615977428052aa.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 167
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_18_jpg.rf.b7d515e75ceaee61b7b867674c09a3b9.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 168
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_19_jpg.rf.de6f3690e5d313ce8bde70e73e12cc28.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 169
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_20_jpg.rf.8af90f16bf38a45c61d91490078a01c9.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 170
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_21_jpg.rf.1f08f437e7efaa2913b852e7f043f9ca.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 5,
+      "image_id": 171
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_22_jpg.rf.26323ad75aac6fe32175834d2840e708.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 15,
+      "image_id": 172
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_23_jpg.rf.9b472dfcd7b6d761c9a92b8273471ba5.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 3,
+      "image_id": 173
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_24_jpg.rf.244a151969551acec97c1bd64cf042cf.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 174
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_25_jpg.rf.714e2133f71811c21877e992d651da9d.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 4,
+      "image_id": 175
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_26_jpg.rf.6687af8fbbba46de943edece446bdb56.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 31,
+      "image_id": 176
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_27_jpg.rf.72cd6c49ea82912b34f2d872facade68.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 13,
+      "image_id": 177
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_28_jpg.rf.35f12c2c5d970d3de8afaf30aad6139d.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 12,
+      "image_id": 178
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_29_jpg.rf.d144e7f9a4c00fcf2de5a8ec5ed63cd1.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 179
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154221566_jpg.rf.c3f678987280e58bebaed4a23bd59e11.jpg",
+      "group": "KakaoTalk_20260805_154221566",
+      "fold": 2,
+      "n_objects": 6,
+      "image_id": 180
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_02_jpg.rf.22e3dbba84ef885ec1ec41e1e45b1e54.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 16,
+      "image_id": 181
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_03_jpg.rf.2e7a25a7ece92e79e348e73e866e3c5b.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 182
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_05_jpg.rf.19eed07554ff77ff75195af9864a41fd.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 183
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_06_jpg.rf.e9e23189b21b45db1ecf818de05c886e.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 184
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_07_jpg.rf.a932443c13e52e185fd1d3c81df7b49b.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 185
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_08_jpg.rf.a8e7db4716e8392669a56dc2ae660bb1.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 8,
+      "image_id": 186
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_09_jpg.rf.716e7b310bc7c5a2ecf1bcdb0d0b649a.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 187
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_10_jpg.rf.df6dd8791cddd54b27294c4b61a6b255.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 6,
+      "image_id": 188
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_11_jpg.rf.2bfc927799c64931b21db09284aeff15.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 1,
+      "image_id": 189
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_12_jpg.rf.65167ca69892595ac1be2597852462f6.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 12,
+      "image_id": 190
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_13_jpg.rf.13d27fbee55790cd26c738d964e5569c.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 7,
+      "image_id": 191
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_14_jpg.rf.9636b61b4f83826dba4ce78df5bc0ec2.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 192
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_15_jpg.rf.3bd1e73288160e4bed9092888d3d5325.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 193
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_16_jpg.rf.2ee629431fe3df10ba5392b609534088.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 14,
+      "image_id": 194
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_17_jpg.rf.216b7a52a29bebea3e292578fc88bd46.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 16,
+      "image_id": 195
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_18_jpg.rf.b1443705b717659c319fc6e84a786a70.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 7,
+      "image_id": 196
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_20_jpg.rf.f5e4806ab0f3fc61f0a837e2042fe480.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 197
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_21_jpg.rf.94a510b6039e7d6b4fdbac6117c50a95.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 15,
+      "image_id": 198
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_22_jpg.rf.0eef46adb36c72119e9881ea880fe0cf.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 199
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_23_jpg.rf.57700b56043f1abc7d7f17d697baaf8c.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 16,
+      "image_id": 200
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_26_jpg.rf.43d92d58f56875566bc62732750479b3.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 16,
+      "image_id": 201
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_27_jpg.rf.6ee9bb17172320abab7a8acfaddca690.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 13,
+      "image_id": 202
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_28_jpg.rf.8aae1774feb1e5006e6ae4fa45747d1f.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 10,
+      "image_id": 203
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154412413_jpg.rf.1aa150acc0ae7953e533e3ddc4e7932c.jpg",
+      "group": "KakaoTalk_20260805_154412413",
+      "fold": 2,
+      "n_objects": 9,
+      "image_id": 204
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154421499_01_jpg.rf.2ce0bd967f122b866a550cab56abfc56.jpg",
+      "group": "KakaoTalk_20260805_154421499",
+      "fold": 2,
+      "n_objects": 31,
+      "image_id": 205
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154421499_02_jpg.rf.0d2b80e1e62c19035712d452df4a0e34.jpg",
+      "group": "KakaoTalk_20260805_154421499",
+      "fold": 2,
+      "n_objects": 20,
+      "image_id": 206
+    },
+    {
+      "file_name": "KakaoTalk_20260805_154421499_jpg.rf.ba15b1c33370cbbf75c8fe0029bbd867.jpg",
+      "group": "KakaoTalk_20260805_154421499",
+      "fold": 2,
+      "n_objects": 11,
+      "image_id": 207
+    }
+  ],
+  "groups": {
+    "KakaoTalk_20260803_103220550": {
+      "kind": "kakao",
+      "fold": 1,
+      "n_images": 13,
+      "n_objects": 172,
+      "file_names": [
+        "KakaoTalk_20260803_103220550_02_jpg.rf.444d9b89d9553caa153e337c7dfea198.jpg",
+        "KakaoTalk_20260803_103220550_03_jpg.rf.b83970f600fe6b9cf19b28e3268a22f7.jpg",
+        "KakaoTalk_20260803_103220550_04_jpg.rf.f1134971a8768ba985f9737e4fffe995.jpg",
+        "KakaoTalk_20260803_103220550_07_jpg.rf.a42c49924f96a28b90046ddbbac6a24a.jpg",
+        "KakaoTalk_20260803_103220550_08_jpg.rf.92c76cb2104a7dbfb9362260530cd312.jpg",
+        "KakaoTalk_20260803_103220550_09_jpg.rf.e017ec57cf8fb5130c5df36da35cdce0.jpg",
+        "KakaoTalk_20260803_103220550_10_jpg.rf.00d60433f4b2d74888ec7e65bd131826.jpg",
+        "KakaoTalk_20260803_103220550_11_jpg.rf.abdb9abac94b7bc5792d91844aba6b27.jpg",
+        "KakaoTalk_20260803_103220550_12_jpg.rf.39784a3ffd12adc3f34cf35442ad47b5.jpg",
+        "KakaoTalk_20260803_103220550_14_jpg.rf.4248b4b042e304f9e66608e390eb469d.jpg",
+        "KakaoTalk_20260803_103220550_15_jpg.rf.ac0f2364daeab7546527e84b5d513726.jpg",
+        "KakaoTalk_20260803_103220550_16_jpg.rf.7822020bec5a418bc93e873c8886fe32.jpg",
+        "KakaoTalk_20260803_103220550_17_jpg.rf.5bd2b5231baea7a26a89d07bda033ecf.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "KakaoTalk_20260803_103220550_01_jpg.rf.d9be7a52690cd313c97630e59a7cf412.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "KakaoTalk_20260803_103220550_05_jpg.rf.fddd564f42e59637ed35b7465cadd8a2.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "KakaoTalk_20260803_103220550_06_jpg.rf.404db2c3e391c0a2046e24261bba0bd8.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "KakaoTalk_20260803_103220550_13_jpg.rf.7c26d8fd375c7df093a509dadc210fdb.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "KakaoTalk_20260803_103220550_jpg.rf.bac874f2190e7bfcf75f8931571a2c14.jpg",
+          "split": "valid"
+        }
+      ]
+    },
+    "KakaoTalk_20260805_154221566": {
+      "kind": "kakao",
+      "fold": 2,
+      "n_images": 29,
+      "n_objects": 319,
+      "file_names": [
+        "KakaoTalk_20260805_154221566_01_jpg.rf.18821bd4fc16a6f48af2f8a85444d450.jpg",
+        "KakaoTalk_20260805_154221566_02_jpg.rf.985cac7860523ef889520e4e9b74723d.jpg",
+        "KakaoTalk_20260805_154221566_03_jpg.rf.bad7c5376d14fbf64d8ef32c218c61cc.jpg",
+        "KakaoTalk_20260805_154221566_04_jpg.rf.bf44b3f2b96c5dda6dbf8cf9561dbdb7.jpg",
+        "KakaoTalk_20260805_154221566_06_jpg.rf.cfb4de1c821e18b491f69d24fba72d40.jpg",
+        "KakaoTalk_20260805_154221566_07_jpg.rf.f545cb6616f0317d13a4752d700a7c62.jpg",
+        "KakaoTalk_20260805_154221566_08_jpg.rf.ab398066aa9aafc4ab5be5a6845f83cf.jpg",
+        "KakaoTalk_20260805_154221566_09_jpg.rf.c87324d005fd6a6e5e63b6ce743574bd.jpg",
+        "KakaoTalk_20260805_154221566_10_jpg.rf.a2307089cd80be800865097c85879f60.jpg",
+        "KakaoTalk_20260805_154221566_11_jpg.rf.f8063cad76d8837eb634f7cb2754f697.jpg",
+        "KakaoTalk_20260805_154221566_12_jpg.rf.d7335d24840cbc226d9e28821ad32ea9.jpg",
+        "KakaoTalk_20260805_154221566_13_jpg.rf.81ef237f852238472fe67b4a05778e68.jpg",
+        "KakaoTalk_20260805_154221566_14_jpg.rf.c91a0e2afce06781d6d8b75e470f700a.jpg",
+        "KakaoTalk_20260805_154221566_15_jpg.rf.057bc3669cd49f1a7e0f36b97159999c.jpg",
+        "KakaoTalk_20260805_154221566_16_jpg.rf.90a71618bea83b29fd05c2d10a885fb0.jpg",
+        "KakaoTalk_20260805_154221566_17_jpg.rf.e171878514daac4656615977428052aa.jpg",
+        "KakaoTalk_20260805_154221566_18_jpg.rf.b7d515e75ceaee61b7b867674c09a3b9.jpg",
+        "KakaoTalk_20260805_154221566_19_jpg.rf.de6f3690e5d313ce8bde70e73e12cc28.jpg",
+        "KakaoTalk_20260805_154221566_20_jpg.rf.8af90f16bf38a45c61d91490078a01c9.jpg",
+        "KakaoTalk_20260805_154221566_21_jpg.rf.1f08f437e7efaa2913b852e7f043f9ca.jpg",
+        "KakaoTalk_20260805_154221566_22_jpg.rf.26323ad75aac6fe32175834d2840e708.jpg",
+        "KakaoTalk_20260805_154221566_23_jpg.rf.9b472dfcd7b6d761c9a92b8273471ba5.jpg",
+        "KakaoTalk_20260805_154221566_24_jpg.rf.244a151969551acec97c1bd64cf042cf.jpg",
+        "KakaoTalk_20260805_154221566_25_jpg.rf.714e2133f71811c21877e992d651da9d.jpg",
+        "KakaoTalk_20260805_154221566_26_jpg.rf.6687af8fbbba46de943edece446bdb56.jpg",
+        "KakaoTalk_20260805_154221566_27_jpg.rf.72cd6c49ea82912b34f2d872facade68.jpg",
+        "KakaoTalk_20260805_154221566_28_jpg.rf.35f12c2c5d970d3de8afaf30aad6139d.jpg",
+        "KakaoTalk_20260805_154221566_29_jpg.rf.d144e7f9a4c00fcf2de5a8ec5ed63cd1.jpg",
+        "KakaoTalk_20260805_154221566_jpg.rf.c3f678987280e58bebaed4a23bd59e11.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "KakaoTalk_20260805_154221566_05_jpg.rf.42282e9138f295e8a846f171400b9f5e.jpg",
+          "split": "test"
+        }
+      ]
+    },
+    "KakaoTalk_20260805_154412413": {
+      "kind": "kakao",
+      "fold": 2,
+      "n_images": 24,
+      "n_objects": 261,
+      "file_names": [
+        "KakaoTalk_20260805_154412413_02_jpg.rf.22e3dbba84ef885ec1ec41e1e45b1e54.jpg",
+        "KakaoTalk_20260805_154412413_03_jpg.rf.2e7a25a7ece92e79e348e73e866e3c5b.jpg",
+        "KakaoTalk_20260805_154412413_05_jpg.rf.19eed07554ff77ff75195af9864a41fd.jpg",
+        "KakaoTalk_20260805_154412413_06_jpg.rf.e9e23189b21b45db1ecf818de05c886e.jpg",
+        "KakaoTalk_20260805_154412413_07_jpg.rf.a932443c13e52e185fd1d3c81df7b49b.jpg",
+        "KakaoTalk_20260805_154412413_08_jpg.rf.a8e7db4716e8392669a56dc2ae660bb1.jpg",
+        "KakaoTalk_20260805_154412413_09_jpg.rf.716e7b310bc7c5a2ecf1bcdb0d0b649a.jpg",
+        "KakaoTalk_20260805_154412413_10_jpg.rf.df6dd8791cddd54b27294c4b61a6b255.jpg",
+        "KakaoTalk_20260805_154412413_11_jpg.rf.2bfc927799c64931b21db09284aeff15.jpg",
+        "KakaoTalk_20260805_154412413_12_jpg.rf.65167ca69892595ac1be2597852462f6.jpg",
+        "KakaoTalk_20260805_154412413_13_jpg.rf.13d27fbee55790cd26c738d964e5569c.jpg",
+        "KakaoTalk_20260805_154412413_14_jpg.rf.9636b61b4f83826dba4ce78df5bc0ec2.jpg",
+        "KakaoTalk_20260805_154412413_15_jpg.rf.3bd1e73288160e4bed9092888d3d5325.jpg",
+        "KakaoTalk_20260805_154412413_16_jpg.rf.2ee629431fe3df10ba5392b609534088.jpg",
+        "KakaoTalk_20260805_154412413_17_jpg.rf.216b7a52a29bebea3e292578fc88bd46.jpg",
+        "KakaoTalk_20260805_154412413_18_jpg.rf.b1443705b717659c319fc6e84a786a70.jpg",
+        "KakaoTalk_20260805_154412413_20_jpg.rf.f5e4806ab0f3fc61f0a837e2042fe480.jpg",
+        "KakaoTalk_20260805_154412413_21_jpg.rf.94a510b6039e7d6b4fdbac6117c50a95.jpg",
+        "KakaoTalk_20260805_154412413_22_jpg.rf.0eef46adb36c72119e9881ea880fe0cf.jpg",
+        "KakaoTalk_20260805_154412413_23_jpg.rf.57700b56043f1abc7d7f17d697baaf8c.jpg",
+        "KakaoTalk_20260805_154412413_26_jpg.rf.43d92d58f56875566bc62732750479b3.jpg",
+        "KakaoTalk_20260805_154412413_27_jpg.rf.6ee9bb17172320abab7a8acfaddca690.jpg",
+        "KakaoTalk_20260805_154412413_28_jpg.rf.8aae1774feb1e5006e6ae4fa45747d1f.jpg",
+        "KakaoTalk_20260805_154412413_jpg.rf.1aa150acc0ae7953e533e3ddc4e7932c.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "KakaoTalk_20260805_154412413_01_jpg.rf.2146d87b695f92f7a3a3659ce4f49c41.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "KakaoTalk_20260805_154412413_04_jpg.rf.b3c29bb47567b66257275e57b9f20dff.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "KakaoTalk_20260805_154412413_19_jpg.rf.2d0bd83fef0fae35e7bdb341d51b26aa.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "KakaoTalk_20260805_154412413_24_jpg.rf.6a53bdce98e1a6a0779dfb033b57a72c.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "KakaoTalk_20260805_154412413_25_jpg.rf.1c277decf60e9120d20daef570980d40.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "KakaoTalk_20260805_154412413_29_jpg.rf.397f26fb214bacefbf6ab7591e58d0f0.jpg",
+          "split": "valid"
+        }
+      ]
+    },
+    "KakaoTalk_20260805_154421499": {
+      "kind": "kakao",
+      "fold": 2,
+      "n_images": 3,
+      "n_objects": 62,
+      "file_names": [
+        "KakaoTalk_20260805_154421499_01_jpg.rf.2ce0bd967f122b866a550cab56abfc56.jpg",
+        "KakaoTalk_20260805_154421499_02_jpg.rf.0d2b80e1e62c19035712d452df4a0e34.jpg",
+        "KakaoTalk_20260805_154421499_jpg.rf.ba15b1c33370cbbf75c8fe0029bbd867.jpg"
+      ],
+      "bridge_captures": []
+    },
+    "session_20260820_151427": {
+      "kind": "time",
+      "fold": 2,
+      "n_images": 8,
+      "n_objects": 85,
+      "file_names": [
+        "20260820_151427_jpg.rf.fb4ec49a28e0363e7bb5231252c3c9e5.jpg",
+        "20260820_151513_jpg.rf.5eb48364e6138cdb1277007312da2f50.jpg",
+        "20260820_151540_jpg.rf.755366370e8b0e59801c7b080fb03cdb.jpg",
+        "20260820_151604_jpg.rf.7223a34c24e1f955f99c954e8ce854b3.jpg",
+        "20260820_151627_jpg.rf.791687568fef88c0e7898fb8cacce44b.jpg",
+        "20260820_151837_jpg.rf.9e0cf8f106fc24e87c51ece05aba4059.jpg",
+        "20260820_151941_jpg.rf.bcb6719caeff7b9c417360cfa5046f97.jpg",
+        "20260820_152020_jpg.rf.ef3b01baeba9a45574680b4e315bd77c.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "20260820_151532_jpg.rf.36c2a4396c5d9e603cd2f784a8e37cdf.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_151824_jpg.rf.9cc951599c007c9c1a5c2099d057c556.jpg",
+          "split": "valid"
+        }
+      ]
+    },
+    "session_20260820_152256": {
+      "kind": "time",
+      "fold": 2,
+      "n_images": 9,
+      "n_objects": 81,
+      "file_names": [
+        "20260820_152305_jpg.rf.59c0cdca9478bfd619ad7c6d7103380d.jpg",
+        "20260820_152330_jpg.rf.080f858dc49ef92170343d7f6f773468.jpg",
+        "20260820_152347_jpg.rf.d0ece7d882889ff0719bfa28295b4d88.jpg",
+        "20260820_152612_jpg.rf.f7ba835ad721332be3eba9ec92ff5cfc.jpg",
+        "20260820_152749_jpg.rf.f89292304538a02965a4db9eb17e84b0.jpg",
+        "20260820_152757_jpg.rf.674e40a28a526a050264d2918717c12b.jpg",
+        "20260820_152813_jpg.rf.64c03d7ebcce5fab482653d7c6771eaa.jpg",
+        "20260820_152823_jpg.rf.097c93ade1aeb5d994864b7de846a1e7.jpg",
+        "20260820_152833_jpg.rf.eb49fce04b780d8691a0c35f512707fe.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "20260820_152256_jpg.rf.932e17e0dda79c90229336cd32b96452.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_152313_jpg.rf.a1e150785c89cc26bc2e951d4dd22df7.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_152434_jpg.rf.6b1bd77c92b93c4ee813cf31021f66f3.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_152742_jpg.rf.ebacb83bedf4d9788923e75ab20cef5a.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_152806_jpg.rf.77262a1c68eba74b2ab6a04da87d857a.jpg",
+          "split": "valid"
+        }
+      ]
+    },
+    "session_20260820_153137": {
+      "kind": "time",
+      "fold": 0,
+      "n_images": 82,
+      "n_objects": 762,
+      "file_names": [
+        "20260820_153137_jpg.rf.370f42737a34f5f841ea4f2ac3c88d3f.jpg",
+        "20260820_153156_jpg.rf.0d8d3ead4c492326534eb6033f88885c.jpg",
+        "20260820_153254_jpg.rf.a3637ac1916168bfc548d18b12810671.jpg",
+        "20260820_153344_jpg.rf.d5517efbbe6cbdf60b16cd74cc92ba5d.jpg",
+        "20260820_153439_jpg.rf.fa8a8c7f26bd964af99e81ed285b40c4.jpg",
+        "20260820_153458_jpg.rf.8fdbf592a94aba5acbaf7a7ca4e8315b.jpg",
+        "20260820_153514_jpg.rf.854efa6620b795ee41b09c436d45d495.jpg",
+        "20260820_153525_jpg.rf.52f04d4edd963b8cebdff44665a84c0d.jpg",
+        "20260820_153552_jpg.rf.a33410f863316665d0b5d5d0b1310931.jpg",
+        "20260820_153632_jpg.rf.a5d6d3140ef9d07c8c913cf11da7c0eb.jpg",
+        "20260820_153710_jpg.rf.07e40408f44d8fd52fe09633bd4836ef.jpg",
+        "20260820_153717_jpg.rf.887c247a57388c86c6416659fcad84b9.jpg",
+        "20260820_153735_jpg.rf.7f963f06725cd9fdcc9d620b14361772.jpg",
+        "20260820_153755_jpg.rf.da91aab160d81727a1d3719a23ae49b6.jpg",
+        "20260820_154023_jpg.rf.f684634c0d60622356c265a840c33078.jpg",
+        "20260820_154029_jpg.rf.18cdae0813d332dac64ca5a969253e24.jpg",
+        "20260820_154046_jpg.rf.7bd2a84852d297bffb66b5fc34cad8ba.jpg",
+        "20260820_154149_jpg.rf.5a1dd742096026fa174c60f91eda9190.jpg",
+        "20260820_154225_jpg.rf.3f11962d71c85895f0b87856b0353741.jpg",
+        "20260820_154232_jpg.rf.fe1ee2c3fdce943cead591b6267f8f3a.jpg",
+        "20260820_154243_jpg.rf.466a22127b8ccf8dd80fcf17e8317fca.jpg",
+        "20260820_154254_jpg.rf.b3b30e154128813da2c58649394a56ce.jpg",
+        "20260820_154309_jpg.rf.bb42a394caf038471cf2aa58034eef31.jpg",
+        "20260820_154316_jpg.rf.ef5c8cfec4246d55df5164ed4980a47b.jpg",
+        "20260820_154407_jpg.rf.11326d0171f95f4d1af823aca2d19d4a.jpg",
+        "20260820_154424_jpg.rf.2244958842a797383546aed440398e54.jpg",
+        "20260820_154439_jpg.rf.3bc380b5b8d325e3ea6d1994ca012f64.jpg",
+        "20260820_154507_jpg.rf.add8467a30eecde0c57b22efabf39bd9.jpg",
+        "20260820_154515_jpg.rf.6b787138832afc68ec73b11445a4b344.jpg",
+        "20260820_154547_jpg.rf.5aeca58914ab75e412257ad8471eb471.jpg",
+        "20260820_154605_jpg.rf.a3b26b175708cfce7c2eeb331afb824e.jpg",
+        "20260820_154703_jpg.rf.8dcbd1ce70c453eeacd9e962a8d6092f.jpg",
+        "20260820_154714_jpg.rf.97829cc30663356d563324e831042d6f.jpg",
+        "20260820_154722_jpg.rf.fa081854d849d434b40415c555b4c0ce.jpg",
+        "20260820_154742_jpg.rf.8aab54646756d30961f6b40481749f16.jpg",
+        "20260820_154757_jpg.rf.2d701231b6f80cdcbb5912fd33a71746.jpg",
+        "20260820_154811_jpg.rf.52ae75c4c29ee06780e991525ef52076.jpg",
+        "20260820_154828_jpg.rf.1e0959c975731e7bcaf528f41ea26eb4.jpg",
+        "20260820_154839_jpg.rf.8d511d6a5ca4a0115848119e79131b97.jpg",
+        "20260820_154848_jpg.rf.a754d88fd66267e05b23f214eeae1d78.jpg",
+        "20260820_154904_jpg.rf.68a7f90b4f23a9074f48bcb0583f03fd.jpg",
+        "20260820_154914_jpg.rf.f602aa8027a7e069c1f0b0dcdbf9de47.jpg",
+        "20260820_154935_jpg.rf.4e9000375ebd7d71e2ff0f7b07b96046.jpg",
+        "20260820_154948_jpg.rf.7de82c881af7c7ba6db41e44babb7238.jpg",
+        "20260820_155005_jpg.rf.0cf4ee30c2e62baf112d9e5d6c5bd5cf.jpg",
+        "20260820_155054_jpg.rf.ab3488260cb1e297a4ecc81687ff5ea8.jpg",
+        "20260820_155119_jpg.rf.86b80a8fb987f9bcc50e992dcf41c787.jpg",
+        "20260820_155136_jpg.rf.bd82c1f64049ec14e73c83fefdef688e.jpg",
+        "20260820_155157_jpg.rf.bd2c5aeb0d13ea2d086af9dcd2b84fa1.jpg",
+        "20260820_155209_jpg.rf.c77b5f75ff58cafbb512ee98e0d4b94c.jpg",
+        "20260820_155222_jpg.rf.0cd0ef28d3f0e8d226f8692ca7f922f3.jpg",
+        "20260820_155229_jpg.rf.eb15e2bb0e1e138a4e3dd759243b051e.jpg",
+        "20260820_155312_jpg.rf.19f046656a3b6320bee1e4873ed59e8a.jpg",
+        "20260820_155356_jpg.rf.3e8689909f2932f79eba9d5143b7d6ae.jpg",
+        "20260820_155420_jpg.rf.bc4f2ad22b70c9ff46267b4e9f779100.jpg",
+        "20260820_155542_jpg.rf.bbedfd329d40fa2af6bb6d498812f3ab.jpg",
+        "20260820_155611_jpg.rf.318ca6c6c7a2d6989f14abb6bd153d53.jpg",
+        "20260820_155624_jpg.rf.99ed846f4b1a2f6d994ecd38d445060a.jpg",
+        "20260820_155634_jpg.rf.ebfac032a15797ab7a1d9b4c888bf0e6.jpg",
+        "20260820_155640_jpg.rf.34addf8f75647f7d4d7242451b288878.jpg",
+        "20260820_155719_jpg.rf.a92d5d1c8ca3976528fd0369328bdd0d.jpg",
+        "20260820_155725_jpg.rf.ca2570e8c6e718bb041e6297195b14f3.jpg",
+        "20260820_155744_jpg.rf.2a2cfceed3204446e4be6ac7760e674d.jpg",
+        "20260820_155754_jpg.rf.928ff6a28df910fe7be95d1180d17ddc.jpg",
+        "20260820_155848_jpg.rf.e7d34b494983969ead4ee33461b5ec20.jpg",
+        "20260820_155930_jpg.rf.b170f7551633d3e13b669c189df85417.jpg",
+        "20260820_160009_jpg.rf.b6eb8aa7cfa386f32304d43f075345f3.jpg",
+        "20260820_160021_jpg.rf.f0f04d9c7370b219985774d269d78784.jpg",
+        "20260820_160105_jpg.rf.f32bcfb87b0cdf7735e566b89ac77a76.jpg",
+        "20260820_160113_jpg.rf.5752006487d498431cf66d941578e50c.jpg",
+        "20260820_160120_jpg.rf.7c22d5ba86450cd1c7ba4b32a7446dd7.jpg",
+        "20260820_160127_jpg.rf.4bc4895fae36553191c30a16cc39e4d6.jpg",
+        "20260820_160133_jpg.rf.d94276bc08c6f2f309a564b5c45290a4.jpg",
+        "20260820_160140_jpg.rf.9f8c377fe68bf2ba892e1de868a500c6.jpg",
+        "20260820_160155_jpg.rf.8097e7a3e314e823c75b02fd28ea6ad8.jpg",
+        "20260820_160200_jpg.rf.0d154b12a1157abcd2ab0fe1710b5b0d.jpg",
+        "20260820_160213_jpg.rf.6394092bf3361755c69f2fdc41b456af.jpg",
+        "20260820_160221_jpg.rf.7d736582d8bea81046c188ae20b173fe.jpg",
+        "20260820_160243_jpg.rf.f848525a13339cd1e198a2da65c7d5c2.jpg",
+        "20260820_160308_jpg.rf.ae2d7926e285de3fb0613eefa01aaa4e.jpg",
+        "20260820_160324_jpg.rf.54974c5fafd2ea5b2c47ec11ffa886b3.jpg",
+        "20260820_160342_jpg.rf.cd980c91b9ecc42241c0bdd322374d16.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "20260820_153202_jpg.rf.98de4885c68da00cbda97b4e56f39659.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_153229_jpg.rf.c555c7be68ff0cf7e0ac498af03eab68.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_153356_jpg.rf.00781f6f4214a63b4f76c91cbfac47f2.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_153537_jpg.rf.029e5f7ec64d956e6a91fd7163d0f22c.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_153646_jpg.rf.d48fc67add5d6ecd0656b2f944bff1ff.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_153701_jpg.rf.e5e8561d45517e4ac04820d9ca5078f3.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_153842_jpg.rf.db42f2e9bc46f84f2e071543afaa68eb.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154055_jpg.rf.2df7c2bd1d875a7f62de82870512c630.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154119_jpg.rf.fb31e11513d7e17349610374df55d05d.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154204_jpg.rf.a962f7221ccaf118508eac4b2cd1a120.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154218_jpg.rf.9812a6c69492191785cb1bcb5349559c.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154301_jpg.rf.15c657b888ed250854b67d783fbaecd7.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154327_jpg.rf.ed21b5311fb9b60e1e0736da1235ecfc.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154529_jpg.rf.6e0290a1ef4eee9f9f0e3b405b412d3e.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154536_jpg.rf.d49f2d8ecaaf2fc76f4839b1cde2d5f9.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154556_jpg.rf.fa00d5d737e55a0130bdaa209d43cbdb.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_154616_jpg.rf.8a92b87c20206a05ca623fca7a482e84.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154632_jpg.rf.c1a141e6fabce6f74e10fda2ff242546.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154649_jpg.rf.39ca395067e5098a7cb5e72b43b258ce.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_154955_jpg.rf.d00add5b1a05d1aec4a4fdf92dafedc4.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_155110_jpg.rf.df2c5cf30134811c234b7b9ae25c96cb.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155127_jpg.rf.5ee9a9677fc15949010c73bf21cc01fe.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_155238_jpg.rf.8099cc1c6736481f5212a439af7197aa.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_155259_jpg.rf.75d5b0f08546318660855d184d498d50.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155412_jpg.rf.bbebb639fb8044351c46ded998d1d7b6.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155449_jpg.rf.4eaeab10417dc1c94361e36483cd84a5.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_155646_jpg.rf.6417bf21be40e7091cd6fa6daff73630.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155652_jpg.rf.18fda216c2d4ac3b203c183ffeaa2baf.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155736_jpg.rf.627c4765f87f52f2c0445a61cb28f982.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_155909_jpg.rf.4d2b970e3e7268f712c1140f17d7ba34.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_155920_jpg.rf.44b008fa9c72ab56d9a3bd1a814ec5bf.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_160001_jpg.rf.3ec7130526906196b443506d3613ae0f.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_160028_jpg.rf.cc94e90d90fceef12b8b9626594720f6.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_160051_jpg.rf.ab19f878d2dffe9accbb9f9fc679b8bc.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_160149_jpg.rf.9a168450dd447ff563011b608364121c.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_160233_jpg.rf.d4d0fd2f5ed4670cb7d01b674d5686b5.jpg",
+          "split": "test"
+        }
+      ]
+    },
+    "session_20260820_160634": {
+      "kind": "time",
+      "fold": 1,
+      "n_images": 39,
+      "n_objects": 599,
+      "file_names": [
+        "20260820_160634_jpg.rf.71863a0d0e672a189a35e47c9184ff59.jpg",
+        "20260820_160653_jpg.rf.21829ea8113db76bceff5b5ff9cfcba5.jpg",
+        "20260820_160700_jpg.rf.b8b619e4bf922f760fd1d64a0a684f8f.jpg",
+        "20260820_160708_jpg.rf.f50812e62fd1a94f1cd9a6732af19d8a.jpg",
+        "20260820_160717_jpg.rf.636862b510927923e9baadf3f30299e6.jpg",
+        "20260820_160726_jpg.rf.722f0c542afd16c06ca110048ee7fc70.jpg",
+        "20260820_160758_jpg.rf.4caf72b2cae4dcbc2c0f286fc50c534b.jpg",
+        "20260820_160816_jpg.rf.6129b426cf7c2c32974b360041600625.jpg",
+        "20260820_160826_jpg.rf.48d92916e19bc67acf32c000b6a94c98.jpg",
+        "20260820_160843_jpg.rf.5d6adf28068aef3f2c295bda4685c0ae.jpg",
+        "20260820_160924_jpg.rf.54c7458b1749b62b5e49e63d4afb4ea2.jpg",
+        "20260820_160931_jpg.rf.82a23ad5da9c23ea64a150138328a475.jpg",
+        "20260820_160938_jpg.rf.9e1b86adfa8b1922e2df55cf135bd2cb.jpg",
+        "20260820_160944_jpg.rf.77a44f7748b34db6448e5d16b172ff98.jpg",
+        "20260820_161024_jpg.rf.46bba3490206bd924b0c1d7fb5912fc6.jpg",
+        "20260820_161054_jpg.rf.10b79faff3fa7798f2730d56af2964ab.jpg",
+        "20260820_161105_jpg.rf.cd5c03d49d37f7c099fb789f607dd340.jpg",
+        "20260820_161117_jpg.rf.2d5dd8f428a1b4a1281de26ed1d329da.jpg",
+        "20260820_161133_jpg.rf.532609ba290151872632689d183713b5.jpg",
+        "20260820_161142_jpg.rf.e5e60f4f1d0d40e49e2819fda7f4a6a1.jpg",
+        "20260820_161151_jpg.rf.0664466284019933eec061b012ac85a4.jpg",
+        "20260820_161200_jpg.rf.9640f8bf48d97ea2521f700dc8fa63a3.jpg",
+        "20260820_161225_jpg.rf.c4780ec710c6f77f9bd1c2a02372a608.jpg",
+        "20260820_161240_jpg.rf.59a9bc37f3d6841bd0e8f9720f9ac2c4.jpg",
+        "20260820_161247_jpg.rf.1fd3caf870a7848ce9f197f62464c1a5.jpg",
+        "20260820_161327_jpg.rf.adf3a4247a491f57e7a3bfaefa57f09b.jpg",
+        "20260820_161354_jpg.rf.b0463526ebd06bc57540d18d9d07aea6.jpg",
+        "20260820_161424_jpg.rf.b04e700b5e9133f109aa11855ea22f4b.jpg",
+        "20260820_161441_jpg.rf.23d65d10e9c13198d9c223b21b6b5487.jpg",
+        "20260820_161448_jpg.rf.67d956bad92d4327ec4dcd18a26cbea1.jpg",
+        "20260820_161529_jpg.rf.65245f9716fa8c9db7c7b814b9b7e2eb.jpg",
+        "20260820_161537_jpg.rf.d66172ed6d7743bd3725c29e96dd6e99.jpg",
+        "20260820_161554_jpg.rf.acbd1fdab7f0d4d58e9daafca2c4a201.jpg",
+        "20260820_161622_jpg.rf.caa4929001ea1d110e19fd43e48dea61.jpg",
+        "20260820_161634_jpg.rf.1e16b7a6a6ec38a41f473ee580aa11cc.jpg",
+        "20260820_161730_jpg.rf.41097c9406dbc202c2822000b7457962.jpg",
+        "20260820_161808_jpg.rf.9550cef95e20efbecdf075b22b3c43c9.jpg",
+        "20260820_161823_jpg.rf.349a9c9195d6d3b015fe04962ac826af.jpg",
+        "20260820_161830_jpg.rf.638500f4f50ce159370ba49985787d6e.jpg"
+      ],
+      "bridge_captures": [
+        {
+          "file_name": "20260820_160645_jpg.rf.f827e950cdbf229196d54f0dd36579ba.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_160853_jpg.rf.968818affe76cb2338c8f6efaee2400d.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161009_jpg.rf.0defbe86a818be06fa58edcdcd80723c.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161036_jpg.rf.5f4ee0db66aae9e0bf49753d3d1eecb6.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161207_jpg.rf.e8948880e7f3e50f163f6da249007b01.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161216_jpg.rf.1c6b17a6726f8ac13b0e38f3f0b13e3c.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_161234_jpg.rf.c19eb83633a856c896fcfb6b23272e4b.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161344_jpg.rf.07dc398a8d0f1797c4e62d636ab7aa23.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_161402_jpg.rf.af3d62db482c4f76a18082e4e85195f4.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161433_jpg.rf.9fb20ab687b4d241ec70825648e1c54c.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_161456_jpg.rf.4442ca22686217650e2954ff89ee02fe.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161502_jpg.rf.130bbd18814ebc2dde60e0f1b99b8138.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161515_jpg.rf.2f187a86715966eb58c8bf6bf52fd885.jpg",
+          "split": "test"
+        },
+        {
+          "file_name": "20260820_161646_jpg.rf.f57de13861145fb48ba02f799938c21d.jpg",
+          "split": "valid"
+        },
+        {
+          "file_name": "20260820_161707_jpg.rf.fe3c6cb52f0146af9ca5d35f9ee8d26a.jpg",
+          "split": "valid"
+        }
+      ]
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "n_images": 82,
+      "n_objects": 762,
+      "groups": [
+        "session_20260820_153137"
+      ]
+    },
+    {
+      "fold": 1,
+      "n_images": 52,
+      "n_objects": 771,
+      "groups": [
+        "KakaoTalk_20260803_103220550",
+        "session_20260820_160634"
+      ]
+    },
+    {
+      "fold": 2,
+      "n_images": 73,
+      "n_objects": 808,
+      "groups": [
+        "KakaoTalk_20260805_154221566",
+        "KakaoTalk_20260805_154412413",
+        "KakaoTalk_20260805_154421499",
+        "session_20260820_151427",
+        "session_20260820_152256"
+      ]
+    }
+  ]
+}

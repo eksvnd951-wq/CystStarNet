@@ -1,0 +1,18 @@
+{
+ "schema": "ccn.test3_labels.v1",
+ "test": {
+  "CCN": 208,
+  "FEMALE-CCN": 840
+ },
+ "original_test": {
+  "CCN": 226,
+  "FEMALE-CCN": 822
+ },
+ "test_photos": 50,
+ "class_changed_from_original": {
+  "0->1": 29,
+  "1->0": 11
+ },
+ "decisions_sha256": "679b1462b85c20a2e42ea746f740af6e1a9ee6ec3bb0aee6c53b3aea3b04e89d",
+ "round3_labels_zip_sha256": "1bef4ef7d50e6556f86191135b5ee8b22c2f09ab0071fd30a93122f2171eef01"
+}

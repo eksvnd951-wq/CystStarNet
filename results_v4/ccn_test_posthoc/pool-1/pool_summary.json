@@ -1,0 +1,84 @@
+{
+ "schema": "ccn.test_posthoc_pool.v1",
+ "note": "after-the-fact analysis; the test report is not changed",
+ "data": "..\\CCN-5-reviewed5",
+ "bundle": "7940a118c1981c389a39c98a48ebd1b28fa03b6a8c7e51e3572385eb4fdd98b8",
+ "count_thresholds": {
+  "BR2_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "yolov8s_full1280": {
+   "CCN": 0.4,
+   "FEMALE-CCN": 0.55
+  },
+  "yolo11s_full1280": {
+   "CCN": 0.59,
+   "FEMALE-CCN": 0.4
+  },
+  "yolo26s_full1280": {
+   "CCN": 0.29,
+   "FEMALE-CCN": 0.32
+  }
+ },
+ "touch_iou": 0.1,
+ "same_place_iou": 0.3,
+ "shuffle_seed": 20261118,
+ "counted_cyst_detections": {
+  "BR2_full_refined": {
+   "found": 155,
+   "on a female label": 24,
+   "on no label": 128,
+   "on no label, touching a label": 7,
+   "on no label, touching none": 121
+  },
+  "BR3_full_refined": {
+   "found": 148,
+   "on a female label": 10,
+   "on no label": 130,
+   "on no label, touching a label": 8,
+   "on no label, touching none": 122
+  },
+  "yolov8s_full1280": {
+   "found": 146,
+   "on a female label": 15,
+   "on no label": 147,
+   "on no label, touching a label": 3,
+   "on no label, touching none": 144
+  },
+  "yolo11s_full1280": {
+   "found": 148,
+   "on a female label": 16,
+   "on no label": 88,
+   "on no label, touching a label": 1,
+   "on no label, touching none": 87
+  },
+  "yolo26s_full1280": {
+   "found": 162,
+   "on a female label": 16,
+   "on no label": 132,
+   "on no label, touching a label": 5,
+   "on no label, touching none": 127
+  }
+ },
+ "items": 240,
+ "photos_with_items": 50,
+ "items_by_number_of_models": {
+  "1": 92,
+  "2": 49,
+  "3": 34,
+  "4": 18,
+  "5": 47
+ },
+ "items_per_model": {
+  "BR2_full_refined": 121,
+  "BR3_full_refined": 121,
+  "yolov8s_full1280": 143,
+  "yolo11s_full1280": 87,
+  "yolo26s_full1280": 127
+ }
+}

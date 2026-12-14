@@ -1,0 +1,351 @@
+{
+ "schema": "ccn.test_posthoc_report.v1",
+ "note": "After-the-fact analysis, done after the single test evaluation and after its results were seen. The test report is not changed. The pool holds only places where one of the five models counted a cyst; objects that no model counted are still missing from the answer key. One reviewer; every tile started as \"no object\".",
+ "answers_sha256": "81be835a7768c6f492c0e71254d76c228433ded7974af121fa82c4c7106ed0fe",
+ "count_thresholds": {
+  "BR2_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "BR3_full_refined": {
+   "CCN": 0.35,
+   "FEMALE-CCN": 0.39
+  },
+  "yolov8s_full1280": {
+   "CCN": 0.4,
+   "FEMALE-CCN": 0.55
+  },
+  "yolo11s_full1280": {
+   "CCN": 0.59,
+   "FEMALE-CCN": 0.4
+  },
+  "yolo26s_full1280": {
+   "CCN": 0.29,
+   "FEMALE-CCN": 0.32
+  }
+ },
+ "pool_items_by_verdict": {
+  "cyst": 110,
+  "female": 16,
+  "particle": 65,
+  "skip": 49
+ },
+ "pool_items_by_number_of_models": {
+  "1": {
+   "cyst": 20,
+   "female": 7,
+   "particle": 40,
+   "skip": 25
+  },
+  "2": {
+   "cyst": 17,
+   "female": 3,
+   "particle": 15,
+   "skip": 14
+  },
+  "3": {
+   "cyst": 16,
+   "female": 2,
+   "particle": 9,
+   "skip": 7
+  },
+  "4": {
+   "cyst": 15,
+   "female": 1,
+   "particle": 1,
+   "skip": 1
+  },
+  "5": {
+   "cyst": 42,
+   "female": 3,
+   "particle": 0,
+   "skip": 2
+  }
+ },
+ "cyst_detections_touching_no_label_by_verdict": {
+  "BR2_full_refined": {
+   "cyst": 78,
+   "female": 7,
+   "particle": 20,
+   "skip": 16
+  },
+  "BR3_full_refined": {
+   "cyst": 77,
+   "female": 6,
+   "particle": 22,
+   "skip": 17
+  },
+  "yolov8s_full1280": {
+   "cyst": 81,
+   "female": 9,
+   "particle": 28,
+   "skip": 26
+  },
+  "yolo11s_full1280": {
+   "cyst": 65,
+   "female": 6,
+   "particle": 6,
+   "skip": 10
+  },
+  "yolo26s_full1280": {
+   "cyst": 72,
+   "female": 10,
+   "particle": 26,
+   "skip": 19
+  }
+ },
+ "answer_key": {
+  "reviewed": {
+   "CCN": 208,
+   "FEMALE-CCN": 840
+  },
+  "reviewed_plus_confirmed": {
+   "CCN": 318,
+   "FEMALE-CCN": 856
+  },
+  "added": {
+   "cyst": 110,
+   "female": 16
+  },
+  "outline_to_mask_iou_min": 0.8909313725490197
+ },
+ "reviewed": {
+  "rows": {
+   "BR2_full_refined": {
+    "mAP50": 0.7866791196334684,
+    "CCN_AP50": 0.6636890671238596,
+    "FEMALE-CCN_AP50": 0.909669172143077,
+    "CCN_count_MAE": 2.34,
+    "FEMALE_count_MAE": 2.3
+   },
+   "BR3_full_refined": {
+    "mAP50": 0.7852055936210075,
+    "CCN_AP50": 0.6552837047676443,
+    "FEMALE-CCN_AP50": 0.9151274824743708,
+    "CCN_count_MAE": 2.16,
+    "FEMALE_count_MAE": 2.36
+   },
+   "yolov8s_full1280": {
+    "mAP50": 0.7690516601188658,
+    "CCN_AP50": 0.634772510015954,
+    "FEMALE-CCN_AP50": 0.9033308102217776,
+    "CCN_count_MAE": 2.56,
+    "FEMALE_count_MAE": 2.26
+   },
+   "yolo11s_full1280": {
+    "mAP50": 0.7785861268969739,
+    "CCN_AP50": 0.6658019051892394,
+    "FEMALE-CCN_AP50": 0.8913703486047085,
+    "CCN_count_MAE": 1.72,
+    "FEMALE_count_MAE": 2.5
+   },
+   "yolo26s_full1280": {
+    "mAP50": 0.7813249010521146,
+    "CCN_AP50": 0.6614649848908518,
+    "FEMALE-CCN_AP50": 0.9011848172133774,
+    "CCN_count_MAE": 2.52,
+    "FEMALE_count_MAE": 2.22
+   }
+  },
+  "counted_cyst_detections": {
+   "BR2_full_refined": {
+    "found": 155,
+    "on a female label": 24,
+    "on no label": 128
+   },
+   "BR3_full_refined": {
+    "found": 148,
+    "on a female label": 10,
+    "on no label": 130
+   },
+   "yolov8s_full1280": {
+    "found": 146,
+    "on a female label": 15,
+    "on no label": 147
+   },
+   "yolo11s_full1280": {
+    "found": 148,
+    "on a female label": 16,
+    "on no label": 88
+   },
+   "yolo26s_full1280": {
+    "found": 162,
+    "on a female label": 16,
+    "on no label": 132
+   }
+  }
+ },
+ "reviewed_plus_confirmed": {
+  "rows": {
+   "BR2_full_refined": {
+    "mAP50": 0.8481408170480484,
+    "CCN_AP50": 0.7906503568052994,
+    "FEMALE-CCN_AP50": 0.9056312772907981,
+    "CCN_count_MAE": 1.46,
+    "FEMALE_count_MAE": 2.34
+   },
+   "BR3_full_refined": {
+    "mAP50": 0.8539141840891298,
+    "CCN_AP50": 0.7983446400380236,
+    "FEMALE-CCN_AP50": 0.9094837281402358,
+    "CCN_count_MAE": 1.56,
+    "FEMALE_count_MAE": 2.28
+   },
+   "yolov8s_full1280": {
+    "mAP50": 0.8256535025024007,
+    "CCN_AP50": 0.7525881348686796,
+    "FEMALE-CCN_AP50": 0.8987188701361218,
+    "CCN_count_MAE": 1.68,
+    "FEMALE_count_MAE": 2.1
+   },
+   "yolo11s_full1280": {
+    "mAP50": 0.8304403897752523,
+    "CCN_AP50": 0.7805822119013452,
+    "FEMALE-CCN_AP50": 0.8802985676491593,
+    "CCN_count_MAE": 1.68,
+    "FEMALE_count_MAE": 2.42
+   },
+   "yolo26s_full1280": {
+    "mAP50": 0.8305713235604575,
+    "CCN_AP50": 0.7703000150887593,
+    "FEMALE-CCN_AP50": 0.8908426320321555,
+    "CCN_count_MAE": 1.36,
+    "FEMALE_count_MAE": 2.3
+   }
+  },
+  "counted_cyst_detections": {
+   "BR2_full_refined": {
+    "found": 233,
+    "on a female label": 30,
+    "on no label": 44
+   },
+   "BR3_full_refined": {
+    "found": 225,
+    "on a female label": 15,
+    "on no label": 48
+   },
+   "yolov8s_full1280": {
+    "found": 226,
+    "on a female label": 24,
+    "on no label": 58
+   },
+   "yolo11s_full1280": {
+    "found": 213,
+    "on a female label": 22,
+    "on no label": 17
+   },
+   "yolo26s_full1280": {
+    "found": 233,
+    "on a female label": 26,
+    "on no label": 51
+   }
+  },
+  "paired_photo_bootstrap": {
+   "BR2_full_refined - BR3_full_refined": {
+    "mAP50": {
+     "difference": -0.005773367041081001,
+     "ci95": [
+      -0.011766808237805501,
+      0.0006439168980479719
+     ],
+     "share_not_above_zero": 0.962
+    },
+    "CCN_AP50": {
+     "difference": -0.007694283232724253,
+     "ci95": [
+      -0.01664603200023507,
+      0.0038056936831834766
+     ],
+     "share_not_above_zero": 0.9035
+    },
+    "FEMALE-CCN_AP50": {
+     "difference": -0.0038524508494377496,
+     "ci95": [
+      -0.010206425192380924,
+      0.00040081034951976093
+     ],
+     "share_not_above_zero": 0.9675
+    }
+   },
+   "BR2_full_refined - yolov8s_full1280": {
+    "mAP50": {
+     "difference": 0.02248731454564812,
+     "ci95": [
+      0.00876241627960955,
+      0.037969362251324294
+     ],
+     "share_not_above_zero": 0.0025
+    },
+    "CCN_AP50": {
+     "difference": 0.03806222193661979,
+     "ci95": [
+      0.010199833611698208,
+      0.06694757559389276
+     ],
+     "share_not_above_zero": 0.0045
+    },
+    "FEMALE-CCN_AP50": {
+     "difference": 0.006912407154676226,
+     "ci95": [
+      -0.002516991017391554,
+      0.016974208842293854
+     ],
+     "share_not_above_zero": 0.0545
+    }
+   },
+   "BR2_full_refined - yolo11s_full1280": {
+    "mAP50": {
+     "difference": 0.017700427272796637,
+     "ci95": [
+      -7.25774446835791e-05,
+      0.03395011324781103
+     ],
+     "share_not_above_zero": 0.0255
+    },
+    "CCN_AP50": {
+     "difference": 0.010068144903954135,
+     "ci95": [
+      -0.018457646849751264,
+      0.03588371431407665
+     ],
+     "share_not_above_zero": 0.2435
+    },
+    "FEMALE-CCN_AP50": {
+     "difference": 0.025332709641638806,
+     "ci95": [
+      0.011777993593803134,
+      0.03679070851328657
+     ],
+     "share_not_above_zero": 0.0
+    }
+   },
+   "BR2_full_refined - yolo26s_full1280": {
+    "mAP50": {
+     "difference": 0.017569493487591403,
+     "ci95": [
+      0.001136847771910508,
+      0.03406090850083448
+     ],
+     "share_not_above_zero": 0.016
+    },
+    "CCN_AP50": {
+     "difference": 0.020350341716540044,
+     "ci95": [
+      -0.01108248999312724,
+      0.054455091664427926
+     ],
+     "share_not_above_zero": 0.1035
+    },
+    "FEMALE-CCN_AP50": {
+     "difference": 0.014788645258642541,
+     "ci95": [
+      0.002379251401127002,
+      0.023449326678067945
+     ],
+     "share_not_above_zero": 0.0075
+    }
+   }
+  },
+  "n_boot": 2000
+ }
+}
