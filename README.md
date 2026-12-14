@@ -23,6 +23,11 @@ Photographs, annotations and model weights are not in this repository yet.
 
 ## Installation
 
+```
+git clone https://github.com/eksvnd951-wq/CystStarNet.git
+cd CystStarNet
+```
+
 Python 3.11. `pip install -r requirements.txt` (PyTorch: install the build for your CUDA version first).
 
 ## Counting a folder of images
