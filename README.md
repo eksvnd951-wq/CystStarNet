@@ -21,6 +21,10 @@ the default settings of their libraries.
 
 Photographs, annotations and model weights are not in this repository yet.
 
+## Archived version
+
+The version used in the manuscript (v1.0.0) is archived in Zenodo: https://doi.org/10.5281/zenodo.25219888 (all versions: https://doi.org/10.5281/zenodo.25219887).
+
 ## Installation
 
 ```
