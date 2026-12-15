@@ -4,7 +4,7 @@
 
 Descriptive analysis of the annotations of all 312 images (no model, nothing selected for the detectors). Per object,
 from its annotated polygon: equivalent circular diameter, major and minor axes of the fitted ellipse, aspect ratio,
-circularity, solidity (size and shape, pixels at the fixed imaging setting, no physical scale) and the mean CIELAB
+circularity, solidity (size and shape, pixels at the fixed imaging setting, no physical scale) and the mean CIE L*a*b*
 L*, a*, b* inside the polygon (8-bit sRGB of the camera, no colour calibration). Objects whose polygon touches the
 image border are left out (truncated outlines).
 
@@ -132,7 +132,7 @@ def figure(X, y, curves, res):
     names = {CYST: f"Cyst (n = {res['n']['cyst']:,})", FEMALE: f"White female (n = {res['n']['white_female']:,})"}
     panels = [('eqd', 'Equivalent circular diameter (px)', np.arange(10, 101, 2.5)),
               ('aspect', 'Aspect ratio (major/minor axis)', np.arange(1, 2.81, .05)),
-              ('a', 'Mean a* (CIELAB)', np.arange(-10, 16.1, .5))]
+              ('a', 'Mean a* (CIE L*a*b*)', np.arange(-10, 16.1, .5))]
     for ax, (key, label, bins), tag in zip(axes.flat[:3], panels, 'abc'):
         values = X[:, KEYS.index(key)]
         for c in (CYST, FEMALE):
