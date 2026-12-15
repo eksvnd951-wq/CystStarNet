@@ -1,0 +1,361 @@
+{
+ "protocol": "Recall with the correct class by thirds of object size (test set): CystStarNet against each comparison model.\n\n    python tools/ccn_size_recall.py --data ../CCN-5-reviewed5 --bundle results_v4/colab_ccn_defaults\n\nSame detections, count thresholds and matching as Fig. S4b (``ccn_default_figures.test_statistics``): an annotation is\nfound when a counted detection of the same class matches it at a mask IoU >= 0.5. Size is the square root of the\nannotation area; the thirds are the tertiles of each class. Per class and third, CystStarNet is compared with each of\nthe seven comparison models by an exact McNemar test on the same annotations, with Holm correction over the seven\ncomparisons. Writes results_v4/ccn_size_recall/recall_by_size_test.json.\n",
+ "labels": {
+  "BR2": "CystStarNet",
+  "D8": "YOLOv8s-seg",
+  "D11": "YOLO11s-seg",
+  "D26": "YOLO26s-seg",
+  "D8n": "YOLOv8n-seg",
+  "D11n": "YOLO11n-seg",
+  "D26n": "YOLO26n-seg",
+  "DSD": "StarDist"
+ },
+ "classes": {
+  "CCN": {
+   "edges_px": [
+    37.5632799419859,
+    44.76605857119878
+   ],
+   "thirds": {
+    "small": {
+     "n": 69,
+     "recall_CystStarNet": 0.6376811594202898,
+     "models": {
+      "D8": {
+       "recall": 0.43478260869565216,
+       "only_CystStarNet": 16,
+       "only_model": 2,
+       "p_value": 0.001312255859375,
+       "p_holm": 0.003936767578125
+      },
+      "D11": {
+       "recall": 0.4782608695652174,
+       "only_CystStarNet": 14,
+       "only_model": 3,
+       "p_value": 0.012725830078125,
+       "p_holm": 0.02545166015625
+      },
+      "D26": {
+       "recall": 0.5072463768115942,
+       "only_CystStarNet": 13,
+       "only_model": 4,
+       "p_value": 0.049041748046875,
+       "p_holm": 0.049041748046875
+      },
+      "D8n": {
+       "recall": 0.36231884057971014,
+       "only_CystStarNet": 19,
+       "only_model": 0,
+       "p_value": 3.814697265625e-06,
+       "p_holm": 2.6702880859375e-05
+      },
+      "D11n": {
+       "recall": 0.34782608695652173,
+       "only_CystStarNet": 21,
+       "only_model": 1,
+       "p_value": 1.0967254638671875e-05,
+       "p_holm": 6.29425048828125e-05
+      },
+      "D26n": {
+       "recall": 0.43478260869565216,
+       "only_CystStarNet": 15,
+       "only_model": 1,
+       "p_value": 0.000518798828125,
+       "p_holm": 0.0020751953125
+      },
+      "DSD": {
+       "recall": 0.3188405797101449,
+       "only_CystStarNet": 24,
+       "only_model": 2,
+       "p_value": 1.049041748046875e-05,
+       "p_holm": 6.29425048828125e-05
+      }
+     }
+    },
+    "middle": {
+     "n": 69,
+     "recall_CystStarNet": 0.855072463768116,
+     "models": {
+      "D8": {
+       "recall": 0.7246376811594203,
+       "only_CystStarNet": 11,
+       "only_model": 2,
+       "p_value": 0.0224609375,
+       "p_holm": 0.08984375
+      },
+      "D11": {
+       "recall": 0.7681159420289855,
+       "only_CystStarNet": 8,
+       "only_model": 2,
+       "p_value": 0.109375,
+       "p_holm": 0.328125
+      },
+      "D26": {
+       "recall": 0.7681159420289855,
+       "only_CystStarNet": 8,
+       "only_model": 2,
+       "p_value": 0.109375,
+       "p_holm": 0.328125
+      },
+      "D8n": {
+       "recall": 0.6086956521739131,
+       "only_CystStarNet": 18,
+       "only_model": 1,
+       "p_value": 7.62939453125e-05,
+       "p_holm": 0.0005340576171875
+      },
+      "D11n": {
+       "recall": 0.7246376811594203,
+       "only_CystStarNet": 10,
+       "only_model": 1,
+       "p_value": 0.01171875,
+       "p_holm": 0.05859375
+      },
+      "D26n": {
+       "recall": 0.7681159420289855,
+       "only_CystStarNet": 8,
+       "only_model": 2,
+       "p_value": 0.109375,
+       "p_holm": 0.328125
+      },
+      "DSD": {
+       "recall": 0.6086956521739131,
+       "only_CystStarNet": 19,
+       "only_model": 2,
+       "p_value": 0.00022125244140625,
+       "p_holm": 0.0013275146484375
+      }
+     }
+    },
+    "large": {
+     "n": 70,
+     "recall_CystStarNet": 0.7428571428571429,
+     "models": {
+      "D8": {
+       "recall": 0.6571428571428571,
+       "only_CystStarNet": 7,
+       "only_model": 1,
+       "p_value": 0.0703125,
+       "p_holm": 0.421875
+      },
+      "D11": {
+       "recall": 0.7285714285714285,
+       "only_CystStarNet": 2,
+       "only_model": 1,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      },
+      "D26": {
+       "recall": 0.6714285714285714,
+       "only_CystStarNet": 6,
+       "only_model": 1,
+       "p_value": 0.125,
+       "p_holm": 0.625
+      },
+      "D8n": {
+       "recall": 0.7428571428571429,
+       "only_CystStarNet": 3,
+       "only_model": 3,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      },
+      "D11n": {
+       "recall": 0.7,
+       "only_CystStarNet": 5,
+       "only_model": 2,
+       "p_value": 0.453125,
+       "p_holm": 1.0
+      },
+      "D26n": {
+       "recall": 0.7285714285714285,
+       "only_CystStarNet": 4,
+       "only_model": 3,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      },
+      "DSD": {
+       "recall": 0.5571428571428572,
+       "only_CystStarNet": 14,
+       "only_model": 1,
+       "p_value": 0.0009765625,
+       "p_holm": 0.0068359375
+      }
+     }
+    }
+   }
+  },
+  "FEMALE-CCN": {
+   "edges_px": [
+    38.40572873934304,
+    45.77480649052518
+   ],
+   "thirds": {
+    "small": {
+     "n": 279,
+     "recall_CystStarNet": 0.7060931899641577,
+     "models": {
+      "D8": {
+       "recall": 0.6630824372759857,
+       "only_CystStarNet": 28,
+       "only_model": 16,
+       "p_value": 0.09614175442061423,
+       "p_holm": 0.2884252632618427
+      },
+      "D11": {
+       "recall": 0.6451612903225806,
+       "only_CystStarNet": 31,
+       "only_model": 14,
+       "p_value": 0.016094360031274842,
+       "p_holm": 0.08047180015637422
+      },
+      "D26": {
+       "recall": 0.7168458781362007,
+       "only_CystStarNet": 18,
+       "only_model": 21,
+       "p_value": 0.7492586247608418,
+       "p_holm": 0.7492586247608418
+      },
+      "D8n": {
+       "recall": 0.6129032258064516,
+       "only_CystStarNet": 41,
+       "only_model": 15,
+       "p_value": 0.0006855641563783821,
+       "p_holm": 0.0041133849382702925
+      },
+      "D11n": {
+       "recall": 0.6487455197132617,
+       "only_CystStarNet": 32,
+       "only_model": 16,
+       "p_value": 0.029304946720529308,
+       "p_holm": 0.11721978688211723
+      },
+      "D26n": {
+       "recall": 0.6774193548387096,
+       "only_CystStarNet": 28,
+       "only_model": 20,
+       "p_value": 0.31232680747326935,
+       "p_holm": 0.6246536149465387
+      },
+      "DSD": {
+       "recall": 0.5698924731182796,
+       "only_CystStarNet": 49,
+       "only_model": 11,
+       "p_value": 7.561280982396751e-07,
+       "p_holm": 5.292896687677726e-06
+      }
+     }
+    },
+    "middle": {
+     "n": 281,
+     "recall_CystStarNet": 0.9395017793594306,
+     "models": {
+      "D8": {
+       "recall": 0.9395017793594306,
+       "only_CystStarNet": 8,
+       "only_model": 8,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      },
+      "D11": {
+       "recall": 0.9466192170818505,
+       "only_CystStarNet": 5,
+       "only_model": 7,
+       "p_value": 0.7744140625,
+       "p_holm": 1.0
+      },
+      "D26": {
+       "recall": 0.9466192170818505,
+       "only_CystStarNet": 4,
+       "only_model": 6,
+       "p_value": 0.75390625,
+       "p_holm": 1.0
+      },
+      "D8n": {
+       "recall": 0.9288256227758007,
+       "only_CystStarNet": 9,
+       "only_model": 6,
+       "p_value": 0.6072387695312499,
+       "p_holm": 1.0
+      },
+      "D11n": {
+       "recall": 0.9110320284697508,
+       "only_CystStarNet": 14,
+       "only_model": 6,
+       "p_value": 0.11531829833984375,
+       "p_holm": 0.6919097900390625
+      },
+      "D26n": {
+       "recall": 0.9359430604982206,
+       "only_CystStarNet": 9,
+       "only_model": 8,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      },
+      "DSD": {
+       "recall": 0.8505338078291815,
+       "only_CystStarNet": 29,
+       "only_model": 4,
+       "p_value": 1.0928604751825333e-05,
+       "p_holm": 7.650023326277733e-05
+      }
+     }
+    },
+    "large": {
+     "n": 280,
+     "recall_CystStarNet": 0.925,
+     "models": {
+      "D8": {
+       "recall": 0.9714285714285714,
+       "only_CystStarNet": 3,
+       "only_model": 16,
+       "p_value": 0.004425048828125,
+       "p_holm": 0.00885009765625
+      },
+      "D11": {
+       "recall": 0.975,
+       "only_CystStarNet": 2,
+       "only_model": 16,
+       "p_value": 0.001312255859375,
+       "p_holm": 0.003936767578125
+      },
+      "D26": {
+       "recall": 0.9785714285714285,
+       "only_CystStarNet": 1,
+       "only_model": 16,
+       "p_value": 0.000274658203125,
+       "p_holm": 0.001373291015625
+      },
+      "D8n": {
+       "recall": 0.9821428571428571,
+       "only_CystStarNet": 1,
+       "only_model": 17,
+       "p_value": 0.00014495849609375,
+       "p_holm": 0.0008697509765625
+      },
+      "D11n": {
+       "recall": 0.9892857142857143,
+       "only_CystStarNet": 1,
+       "only_model": 19,
+       "p_value": 4.00543212890625e-05,
+       "p_holm": 0.0002803802490234375
+      },
+      "D26n": {
+       "recall": 0.975,
+       "only_CystStarNet": 1,
+       "only_model": 15,
+       "p_value": 0.000518798828125,
+       "p_holm": 0.0020751953125
+      },
+      "DSD": {
+       "recall": 0.9214285714285714,
+       "only_CystStarNet": 15,
+       "only_model": 14,
+       "p_value": 1.0,
+       "p_holm": 1.0
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -20,7 +20,7 @@ ENTRY = ['ccn_paper_figures', 'ccn_paper_supplement', 'ccn_nano_figure', 'ccn_na
          'ccn_test_rescore', 'ccn_total_counts', 'ccn_seed_runs', 'ccn_count_images', 'make_notebook_ccn_final',
          'make_notebook_ccn_nano', 'make_notebook_ccn_seeds', 'ccn_baseline_runs', 'ccn_baseline_score',
          'ccn_default_score', 'ccn_default_figures', 'ccn_default_morphometry', 'ccn_speed_stardist',
-         'ccn_architecture_figure', 'ccn_class_morphology']
+         'ccn_architecture_figure', 'ccn_class_morphology', 'ccn_size_recall']
 PACKAGES = ['cyststar_v2', 'cyststar_v3', 'cyststar_v4', 'tests', 'tests_v2', 'tests_v4']
 NOTEBOOKS = ['CCN_Final_Colab.ipynb', 'CCN_Nano_Colab.ipynb', 'CCN_Seeds_Colab.ipynb', 'CCN_Baselines_Colab.ipynb',
              'CCN_Defaults_Colab.ipynb']
@@ -29,7 +29,7 @@ RESULTS = ['colab_ccn_star/7940a118c198', 'colab_ccn_star/2a24ce4a492b', 'ccn_to
            'ccn_table_intervals', 'ccn_test_morphometry', 'ccn_test_posthoc', 'ccn_nano_extra', 'ccn_yolo_agnostic',
            'ccn_test_rescore', 'ccn_small_object_angles', 'speed', 'folds.json', 'colab_ccn_star/f63a2bf84c75',
            'colab_ccn_defaults', 'ccn_baseline_score', 'ccn_default_score', 'ccn_default_extra',
-           'ccn_default_morphometry', 'speed_defaults', 'ccn_class_morphology']
+           'ccn_default_morphometry', 'speed_defaults', 'ccn_class_morphology', 'ccn_size_recall']
 PAPER_DATA = ['figures_final/valid/statistics.json', 'figures_final/test/statistics.json',
               'figures_final/test_constant_rule/statistics.json']
 DATA_SUFFIXES = {'.json', '.csv', '.gz', '.yaml', '.txt'}
