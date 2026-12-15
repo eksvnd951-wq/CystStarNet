@@ -17,7 +17,7 @@ the default settings of their libraries.
 | `CCN_Nano_Colab.ipynb`, `CCN_Baselines_Colab.ipynb`, `CCN_Seeds_Colab.ipynb` | earlier comparison runs with settings adapted to the dataset (YOLO n, StarDist), GPU timing, repeated seeds |
 | `tools/` | statistics and figures of the manuscript; each script states its command and its output in its docstring |
 | `results_v4/colab_ccn_star/`, `results_v4/colab_ccn_defaults/` | saved predictions of every model on the validation and test sets, training logs, environment |
-| `results_v4/<analysis>/` | saved statistics (JSON) of each analysis; those of the manuscript tables are in `ccn_default_score/`, `ccn_default_extra/`, `ccn_default_morphometry/` and `speed_defaults/` |
+| `results_v4/<analysis>/` | saved statistics (JSON) of each analysis; those of the manuscript tables are in `ccn_default_score/`, `ccn_default_extra/`, `ccn_default_morphometry/` and `speed_defaults/`; size, shape and color of the annotations in `ccn_class_morphology/` |
 
 Photographs, annotations and model weights are not in this repository yet.
 

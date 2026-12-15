@@ -1,0 +1,195 @@
+{
+ "n": {
+  "cyst": 1627,
+  "white_female": 4785,
+  "images": 312,
+  "sessions": 12,
+  "left_out_at_border": 347
+ },
+ "features": {
+  "eqd": {
+   "cyst_quartiles": [
+    38.51281860651348,
+    44.230257708573795,
+    51.45580572089965
+   ],
+   "white_female_quartiles": [
+    40.8794190573313,
+    46.843833840397515,
+    52.74329497411638
+   ],
+   "auc_single": 0.5612083576583502,
+   "median_ratio_female_to_cyst": 1.0590902306978214
+  },
+  "major": {
+   "cyst_quartiles": [
+    49.97630310058594,
+    57.40951919555664,
+    66.78485488891602
+   ],
+   "white_female_quartiles": [
+    52.996273040771484,
+    60.65980911254883,
+    68.59143829345703
+   ],
+   "auc_single": 0.5664341098713648,
+   "median_ratio_female_to_cyst": 1.0566158707220763
+  },
+  "minor": {
+   "cyst_quartiles": [
+    32.65286064147949,
+    38.0667839050293,
+    44.344207763671875
+   ],
+   "white_female_quartiles": [
+    34.691749572753906,
+    40.08744430541992,
+    45.73455047607422
+   ],
+   "auc_single": 0.5568151472121122,
+   "median_ratio_female_to_cyst": 1.053081983637805
+  },
+  "aspect": {
+   "cyst_quartiles": [
+    1.3297136252438833,
+    1.5081409342631038,
+    1.6821590255920549
+   ],
+   "white_female_quartiles": [
+    1.3729971136869594,
+    1.518068944948765,
+    1.659296044111117
+   ],
+   "auc_single": 0.5127843297438279,
+   "median_ratio_female_to_cyst": 1.0065829462354008
+  },
+  "circularity": {
+   "cyst_quartiles": [
+    0.8218670143352911,
+    0.8692197668839645,
+    0.9064878318788683
+   ],
+   "white_female_quartiles": [
+    0.8408423067178834,
+    0.8793361311873842,
+    0.908662241282451
+   ],
+   "auc_single": 0.5437084106435356,
+   "median_ratio_female_to_cyst": 1.011638442530691
+  },
+  "solidity": {
+   "cyst_quartiles": [
+    0.982442713490467,
+    0.9926304770320808,
+    1.0
+   ],
+   "white_female_quartiles": [
+    0.9918694249939831,
+    1.0,
+    1.0
+   ],
+   "auc_single": 0.6226549880895726,
+   "median_ratio_female_to_cyst": 1.0074242360459793
+  },
+  "L": {
+   "cyst_quartiles": [
+    36.35784910480619,
+    44.20266008501302,
+    51.70819409819835
+   ],
+   "white_female_quartiles": [
+    56.17547018807523,
+    65.09803921568627,
+    72.4419276551485
+   ],
+   "auc_single": 0.8822810475524376,
+   "median_ratio_female_to_cyst": 1.4727176846480752
+  },
+  "a": {
+   "cyst_quartiles": [
+    4.871568217324025,
+    6.247794117647061,
+    7.75922963780107
+   ],
+   "white_female_quartiles": [
+    -2.396011396011403,
+    -0.9620653319283434,
+    0.6121212121212238
+   ],
+   "auc_single": 0.9824866942960324,
+   "median_ratio_female_to_cyst": -0.15398480068524734
+  },
+  "b": {
+   "cyst_quartiles": [
+    8.112753496412537,
+    12.404627006610013,
+    16.487827533382102
+   ],
+   "white_female_quartiles": [
+    12.931754874651801,
+    17.114786767636502,
+    21.573019801980195
+   ],
+   "auc_single": 0.7161828958683758,
+   "median_ratio_female_to_cyst": 1.3797099065144482
+  }
+ },
+ "classifiers": {
+  "Size": {
+   "features": [
+    "eqd",
+    "major",
+    "minor"
+   ],
+   "auc": 0.5515143808215466,
+   "auc_ci95": [
+    0.502029647698128,
+    0.5897122512037475
+   ],
+   "balanced_accuracy": 0.5600964394597694
+  },
+  "Shape": {
+   "features": [
+    "aspect",
+    "circularity",
+    "solidity"
+   ],
+   "auc": 0.599964419645237,
+   "auc_ci95": [
+    0.5762135785767444,
+    0.6121171577777563
+   ],
+   "balanced_accuracy": 0.5503051625553375
+  },
+  "Size + shape": {
+   "features": [
+    "eqd",
+    "major",
+    "minor",
+    "aspect",
+    "circularity",
+    "solidity"
+   ],
+   "auc": 0.6253296160211788,
+   "auc_ci95": [
+    0.5980227431728977,
+    0.6490510410787347
+   ],
+   "balanced_accuracy": 0.6091361873402015
+  },
+  "Color": {
+   "features": [
+    "L",
+    "a",
+    "b"
+   ],
+   "auc": 0.9866140796730203,
+   "auc_ci95": [
+    0.9738043610920233,
+    0.9927450628602974
+   ],
+   "balanced_accuracy": 0.9561693059711414
+  }
+ },
+ "protocol": "Can size or shape tell cysts from white females? Size, shape and colour of the annotated objects (Fig. S5).\n\n    python tools/ccn_class_morphology.py --data ../CCN-5-reviewed5\n\nDescriptive analysis of the annotations of all 312 images (no model, nothing selected for the detectors). Per object,\nfrom its annotated polygon: equivalent circular diameter, major and minor axes of the fitted ellipse, aspect ratio,\ncircularity, solidity (size and shape, pixels at the fixed imaging setting, no physical scale) and the mean CIELAB\nL*, a*, b* inside the polygon (8-bit sRGB of the camera, no colour calibration). Objects whose polygon touches the\nimage border are left out (truncated outlines).\n\nSeparability of the two classes: logistic regression on standardized features (size; shape; size and shape; colour),\nout-of-fold probabilities from 5-fold cross-validation grouped by imaging session (``cyststar_v4.groups``, 120-s gap),\narea under the ROC curve with a 95% interval from 2,000 bootstrap resamples of sessions. The classes were assigned by\ncolour during annotation, so the colour result is expected; the question is how much size and shape carry.\n\nWrites results_v4/ccn_class_morphology/class_morphology.json and paper/figures_v10/supplement/FigS5_size_shape_colour.\n"
+}
