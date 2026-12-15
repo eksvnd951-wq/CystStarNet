@@ -1,0 +1,12 @@
+{
+  "title": "CystStarNet: instance segmentation of white females and cysts of the clover cyst nematode Heterodera trifolii",
+  "description": "Code, Colab notebooks, predictions and statistics for counting and measuring white females and cysts of Heterodera trifolii with CystStarNet, a star-convex instance segmentation model with boundary refinement, and for its comparison with YOLO segmentation models and StarDist.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Park, Yu-Hyeon", "affiliation": "Seoul National University"},
+    {"name": "Lee, Yeong-Jun", "affiliation": "Pusan National University"},
+    {"name": "Jun, Tae-Hwan", "affiliation": "Pusan National University"}
+  ],
+  "keywords": ["Heterodera trifolii", "cyst nematode", "instance segmentation", "deep learning", "plant phenotyping", "object counting"]
+}

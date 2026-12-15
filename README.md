@@ -50,4 +50,4 @@ bootstrap intervals (2,000 resamples).
 ## Third-party software
 
 The YOLO models are trained with Ultralytics 8.4.208 (AGPL-3.0), StarDist with stardist 0.9.2 (BSD-3-Clause) on
-TensorFlow (Apache-2.0). The CystStarNet backbone is loaded with timm (Apache-2.0). The licence of this repository has not been chosen yet.
+TensorFlow (Apache-2.0). The CystStarNet backbone is loaded with timm (Apache-2.0). The code in this repository is released under the MIT License (see LICENSE).
