@@ -6,6 +6,9 @@ instance segmentation model (object centre and 32 radial distances, with a bound
 compared with the small and nano versions of YOLOv8-seg, YOLO11-seg and YOLO26-seg and with StarDist, trained with
 the default settings of their libraries.
 
+Accompanying manuscript (in preparation): *Refined small-object segmentation based on CystStarNet for digital
+phenotyping of the cyst nematode Heterodera trifolii*.
+
 ## Contents
 
 | Path | Content |
