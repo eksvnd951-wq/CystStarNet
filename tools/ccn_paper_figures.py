@@ -304,9 +304,9 @@ def fig_workflow(data_root, valid, image_dir, out, dataset=False):
         panels[0].set_ylabel('Annotated objects')
         for ax in (panels[0], panels[2]):
             ax.get_legend().remove()
-        panels[0].set_ylim(top=panels[0].get_ylim()[1] * 1.12)        # room for the numbers above the bars
-        panels[1].legend(handles=[Patch(facecolor=fg.CLASS_HEX[0], label='Cyst'), Patch(facecolor=fg.CLASS_HEX[1], label='White female')],
-                         loc='lower center', bbox_to_anchor=(.5, 1.02), ncol=2, frameon=False)
+        panels[0].set_ylim(top=panels[0].get_ylim()[1] * 1.35)        # room for the rotated numbers above the bars
+        fig.legend(handles=[Patch(facecolor=fg.CLASS_HEX[0], label='Cyst'), Patch(facecolor=fg.CLASS_HEX[1], label='White female')],
+                   loc='lower center', bbox_to_anchor=(.54, .275), ncol=2, frameon=False)   # above c-e, clear of the letters
         for ax in panels[:2]:
             plt.setp(ax.get_xticklabels(), rotation=25, ha='right', rotation_mode='anchor')
         for ax, text in zip(panels, 'cde'):
@@ -870,7 +870,7 @@ def fig_errors(data, stats, nano, image_dir, out):
                 share = parts[part] / total
                 ax.barh(y, share, left=left, color=colour, height=.72, edgecolor='white', linewidth=.6)
                 if part == 'correct':
-                    ax.text(left + share / 2, y, f'{parts[part]}', ha='center', va='center', color='white')
+                    ax.text(left + share / 2, y, f'{parts[part]}', ha='center', va='center', color='white', fontsize=6.5)
                 left += share
             told.setdefault(key, {})[name] = parts
         row_labels(ax, models, SLOTS)
@@ -895,7 +895,8 @@ def fig_errors(data, stats, nano, image_dir, out):
         told[key]['without_label'] = left
     row_labels(ax, models, SLOTS)
     ax.set_yticklabels([])
-    ax.set_xlim(0, 360)
+    ax.set_xlim(0, 400)                                               # room for the totals
+    ax.set_xticks([0, 100, 200, 300])
     ax.set_xlabel('Detections')
     ax.set_title('Without an\nannotation')
     ax.legend(handles=[Patch(color=colour, label=label) for _, label, colour in OUTCOME]

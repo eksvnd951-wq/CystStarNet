@@ -268,7 +268,7 @@ def main(argv=None):
     fg.MARKER.update(zip(pf.KEYS, fg.ROUND_MARKERS))
     configure(present)
     pf.COUNT_WORDS = {'x': 'Ground-truth count per image', 'y': 'Predicted count per image', 'line': 'Ground truth',
-                      'dashed': 'Ground truth + objects confirmed by the annotator'}
+                      'dashed': 'Ground truth + objects confirmed by the annotators'}
     if not OUT.is_dir():
         shutil.copytree(SOURCE, OUT)
     sources_path = OUT / 'figure_sources.json'

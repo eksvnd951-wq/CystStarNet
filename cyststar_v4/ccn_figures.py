@@ -806,7 +806,7 @@ def dataset_panels(axes, data_root):
         ax.bar(x + offset, [totals[s][k] for s in splits], width=.34, color=CLASS_HEX[k],
                label=CLASS_LABEL[NAMES[k]])
         for xi, s in zip(x, splits):
-            ax.text(xi + offset, totals[s][k], f'{totals[s][k]}', ha='center', va='bottom', fontsize=5.8)
+            ax.text(xi + offset, totals[s][k] * 1.02 + 30, f'{totals[s][k]}', ha='center', va='bottom', fontsize=5.8, rotation=90)
     ax.set_xticks(x)
     ax.set_xticklabels([SPLIT_NAME[s] for s in splits])
     ax.set_ylabel('Labeled objects')
